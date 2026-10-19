@@ -1,35 +1,27 @@
-# Secrets — the most important line in this file.
+
 .env
 .env.*
 !.env.example
 
-# Python
+
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
-
-# Local data stores — ./chroma/ is what vector_store.py writes, and it holds
-# every embedding you paid for. Keep it out of git; rebuild it with ingest.py.
 chroma/
 chroma_db/
 data/cache/
 *.sqlite3
 
-# Local model / embedding caches
 .cache/
 models/
 
-# Editors and OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Crash dumps (Cygwin/Git-Bash on Windows)
 *.stackdump
 
-# Week 6 answers written by evaluate.py and graph_rag_lab.ipynb
-week6/results/
