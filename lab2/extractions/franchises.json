@@ -1,0 +1,95 @@
+{
+ "created": "2026-11-08",
+ "fingerprint": "5533d4caa74f91ab",
+ "complete": true,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "groups": {
+  "Avatar": [
+   "Avatar",
+   "Avatar: The Way of Water",
+   "Avatar: Fire and Ash"
+  ],
+  "Avengers": [
+   "The Avengers",
+   "Avengers: Age of Ultron",
+   "Avengers: Infinity War",
+   "Avengers: Endgame"
+  ],
+  "Despicable Me": [
+   "Despicable Me",
+   "Despicable Me 2"
+  ],
+  "Dune": [
+   "Dune",
+   "Dune: Part Two"
+  ],
+  "Evil Dead": [
+   "Evil Dead Burn",
+   "Evil Dead Rise"
+  ],
+  "Gladiator": [
+   "Gladiator",
+   "Gladiator II"
+  ],
+  "Harry Potter": [
+   "Harry Potter and the Philosopher's Stone",
+   "Harry Potter and the Chamber of Secrets",
+   "Harry Potter and the Prisoner of Azkaban",
+   "Harry Potter and the Goblet of Fire",
+   "Harry Potter and the Deathly Hallows: Part 2"
+  ],
+  "Ice Age": [
+   "Ice Age: Dawn of the Dinosaurs",
+   "Ice Age: Continental Drift"
+  ],
+  "Inside Out": [
+   "Inside Out",
+   "Inside Out 2"
+  ],
+  "Iron Man": [
+   "Iron Man",
+   "Iron Man 2",
+   "Iron Man 3"
+  ],
+  "Mad Max": [
+   "Mad Max: Fury Road",
+   "Furiosa: A Mad Max Saga"
+  ],
+  "Pirates of the Caribbean": [
+   "Pirates of the Caribbean: Dead Man's Chest",
+   "Pirates of the Caribbean: At World's End"
+  ],
+  "Shrek": [
+   "Shrek the Third",
+   "Shrek Forever After"
+  ],
+  "Spider-Man": [
+   "Spider-Man",
+   "Spider-Man: Homecoming",
+   "Spider-Man: Across the Spider-Verse",
+   "Spider-Man: No Way Home",
+   "Spider-Man: Brand New Day"
+  ],
+  "The Devil Wears Prada": [
+   "The Devil Wears Prada",
+   "The Devil Wears Prada 2"
+  ],
+  "The Lord of the Rings": [
+   "The Lord of the Rings: The Fellowship of the Ring",
+   "The Lord of the Rings: The Return of the King"
+  ],
+  "Super Mario": [
+   "The Super Mario Bros. Movie",
+   "The Super Mario Galaxy Movie"
+  ],
+  "Venom": [
+   "Venom: Let There Be Carnage",
+   "Venom: The Last Dance"
+  ],
+  "Zootopia": [
+   "Zootopia",
+   "Zootopia 2"
+  ]
+ }
+}

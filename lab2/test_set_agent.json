@@ -1,0 +1,117 @@
+{
+ "questions": [
+  {
+   "id": "A1",
+   "kind": "agent",
+   "turns": [
+    "How many movies in the database belong to the genre Animation?"
+   ],
+   "expected": "36",
+   "tools": [
+    [
+     "list_movies"
+    ]
+   ],
+   "must": [
+    [
+     "36"
+    ]
+   ]
+  },
+  {
+   "id": "A2",
+   "kind": "agent",
+   "turns": [
+    "Who is Peter Parker's mentor in Spider-Man: Homecoming?"
+   ],
+   "expected": "Tony Stark",
+   "tools": [
+    [
+     "search_movies",
+     "character_facts"
+    ]
+   ],
+   "must": [
+    [
+     "tony stark"
+    ]
+   ]
+  },
+  {
+   "id": "A3",
+   "kind": "agent",
+   "turns": [
+    "Which Harry Potter movie has the highest rating, and what is it about?"
+   ],
+   "expected": "Harry Potter and the Deathly Hallows: Part 2 (8.081); Harry discovers three magical objects that give him powers to rival Voldemort",
+   "tools": [
+    [
+     "list_movies"
+    ],
+    [
+     "search_movies",
+     "character_facts"
+    ]
+   ],
+   "must": [
+    [
+     "deathly hallows"
+    ],
+    [
+     "8.081"
+    ]
+   ]
+  },
+  {
+   "id": "A4",
+   "kind": "agent",
+   "turns": [
+    "Which animation movie in the database has the highest rating?",
+    "And when was it released?"
+   ],
+   "expected": "Avatar Aang: The Last Airbender, released 2026-07-24",
+   "tools": [
+    [
+     "list_movies"
+    ]
+   ],
+   "must": [
+    [
+     "2026-07-24",
+     "july 24"
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "kind": "agent",
+   "turns": [
+    "What was the box office of Iron Man 3?"
+   ],
+   "expected": "not stated (the database has no box office)",
+   "tools": [],
+   "must": []
+  },
+  {
+   "id": "A6",
+   "kind": "agent",
+   "turns": [
+    "How many movies of my favourite genre are in the database?"
+   ],
+   "expected": "36 (the favourite genre is Animation, said in an earlier conversation)",
+   "tools": [
+    [
+     "list_movies"
+    ]
+   ],
+   "must": [
+    [
+     "36"
+    ]
+   ],
+   "memory": [
+    "The user's favourite genre is Animation."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4629 @@
+{
+ "created": "2026-11-08",
+ "chunks": 244,
+ "corpus_fingerprint": "1539a69cdec9b680",
+ "complete": true,
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "per_call": 5,
+ "mentions": [
+  {
+   "name": "Spider-Man",
+   "type": "Character",
+   "chunk": "969681#0"
+  },
+  {
+   "name": "Peter Parker",
+   "type": "Character",
+   "chunk": "969681#0"
+  },
+  {
+   "name": "Odysseus",
+   "type": "Character",
+   "chunk": "1368337#0"
+  },
+  {
+   "name": "Bonnie",
+   "type": "Character",
+   "chunk": "1084244#0"
+  },
+  {
+   "name": "Buzz",
+   "type": "Character",
+   "chunk": "1084244#0"
+  },
+  {
+   "name": "Woody",
+   "type": "Character",
+   "chunk": "1084244#0"
+  },
+  {
+   "name": "Jessie",
+   "type": "Character",
+   "chunk": "1084244#0"
+  },
+  {
+   "name": "the gang",
+   "type": "Organization",
+   "chunk": "1084244#0"
+  },
+  {
+   "name": "Platt family",
+   "type": "Organization",
+   "chunk": "1101383#0"
+  },
+  {
+   "name": "Umbrella Corporation",
+   "type": "Organization",
+   "chunk": "460458#0"
+  },
+  {
+   "name": "Umbrella Corporation",
+   "type": "Organization",
+   "chunk": "460458#1"
+  },
+  {
+   "name": "Thanos",
+   "type": "Character",
+   "chunk": "299536#0"
+  },
+  {
+   "name": "The Avengers",
+   "type": "Organization",
+   "chunk": "299536#0"
+  },
+  {
+   "name": "Thanos",
+   "type": "Character",
+   "chunk": "299536#1"
+  },
+  {
+   "name": "the Avengers",
+   "type": "Organization",
+   "chunk": "299536#1"
+  },
+  {
+   "name": "the Avengers",
+   "type": "Organization",
+   "chunk": "299536#2"
+  },
+  {
+   "name": "Judy Hopps",
+   "type": "Character",
+   "chunk": "1084242#0"
+  },
+  {
+   "name": "Nick Wilde",
+   "type": "Character",
+   "chunk": "1084242#0"
+  },
+  {
+   "name": "Gary De'Snake",
+   "type": "Character",
+   "chunk": "1084242#0"
+  },
+  {
+   "name": "Judy Hopps",
+   "type": "Character",
+   "chunk": "1084242#1"
+  },
+  {
+   "name": "Nick Wilde",
+   "type": "Character",
+   "chunk": "1084242#1"
+  },
+  {
+   "name": "Jake Sully",
+   "type": "Character",
+   "chunk": "83533#0"
+  },
+  {
+   "name": "Neytiri",
+   "type": "Character",
+   "chunk": "83533#0"
+  },
+  {
+   "name": "RDA",
+   "type": "Organization",
+   "chunk": "83533#0"
+  },
+  {
+   "name": "Ash People",
+   "type": "Organization",
+   "chunk": "83533#0"
+  },
+  {
+   "name": "Varang",
+   "type": "Character",
+   "chunk": "83533#1"
+  },
+  {
+   "name": "Ryland Grace",
+   "type": "Character",
+   "chunk": "687163#0"
+  },
+  {
+   "name": "Will Radford",
+   "type": "Character",
+   "chunk": "755898#0"
+  },
+  {
+   "name": "Homeland Security",
+   "type": "Organization",
+   "chunk": "755898#0"
+  },
+  {
+   "name": "Government",
+   "type": "Organization",
+   "chunk": "755898#0"
+  },
+  {
+   "name": "Harry Potter",
+   "type": "Character",
+   "chunk": "671#0"
+  },
+  {
+   "name": "Hogwarts School of Witchcraft and Wizardry",
+   "type": "Organization",
+   "chunk": "671#0"
+  },
+  {
+   "name": "Roz",
+   "type": "Character",
+   "chunk": "1184918#0"
+  },
+  {
+   "name": "Riley",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Joy",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Sadness",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Anger",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Fear",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Disgust",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Anxiety",
+   "type": "Character",
+   "chunk": "1022789#1"
+  },
+  {
+   "name": "Thanos",
+   "type": "Character",
+   "chunk": "299534#0"
+  },
+  {
+   "name": "The Avengers",
+   "type": "Organization",
+   "chunk": "299534#0"
+  },
+  {
+   "name": "Emotions",
+   "type": "Organization",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Joy",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Sadness",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Anger",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Fear",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Disgust",
+   "type": "Character",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Anxiety",
+   "type": "Character",
+   "chunk": "1022789#1"
+  },
+  {
+   "name": "Thanos",
+   "type": "Character",
+   "chunk": "299534#0"
+  },
+  {
+   "name": "The Avengers",
+   "type": "Organization",
+   "chunk": "299534#0"
+  },
+  {
+   "name": "Emotions",
+   "type": "Organization",
+   "chunk": "1022789#0"
+  },
+  {
+   "name": "Bilbo",
+   "type": "Character",
+   "chunk": "122917#0"
+  },
+  {
+   "name": "Smaug",
+   "type": "Character",
+   "chunk": "122917#0"
+  },
+  {
+   "name": "Azog",
+   "type": "Character",
+   "chunk": "122917#0"
+  },
+  {
+   "name": "Dwarves",
+   "type": "Organization",
+   "chunk": "122917#0"
+  },
+  {
+   "name": "Men of Laketown",
+   "type": "Organization",
+   "chunk": "122917#0"
+  },
+  {
+   "name": "Elves of Mirkwood",
+   "type": "Organization",
+   "chunk": "122917#0"
+  },
+  {
+   "name": "Army of Orcs",
+   "type": "Organization",
+   "chunk": "122917#0"
+  },
+  {
+   "name": "Azog the Defiler",
+   "type": "Character",
+   "chunk": "122917#1"
+  },
+  {
+   "name": "Sauron",
+   "type": "Character",
+   "chunk": "122917#1"
+  },
+  {
+   "name": "Bilbo",
+   "type": "Character",
+   "chunk": "122917#1"
+  },
+  {
+   "name": "Army of Orcs",
+   "type": "Organization",
+   "chunk": "122917#1"
+  },
+  {
+   "name": "Dwarves",
+   "type": "Organization",
+   "chunk": "122917#1"
+  },
+  {
+   "name": "Elves",
+   "type": "Organization",
+   "chunk": "122917#1"
+  },
+  {
+   "name": "Men",
+   "type": "Organization",
+   "chunk": "122917#1"
+  },
+  {
+   "name": "Batman",
+   "type": "Character",
+   "chunk": "414906#0"
+  },
+  {
+   "name": "Riddler",
+   "type": "Character",
+   "chunk": "414906#0"
+  },
+  {
+   "name": "Professor Se-jeong",
+   "type": "Character",
+   "chunk": "1375646#0"
+  },
+  {
+   "name": "Authorities",
+   "type": "Organization",
+   "chunk": "1375646#0"
+  },
+  {
+   "name": "Small group of survivors",
+   "type": "Organization",
+   "chunk": "1375646#0"
+  },
+  {
+   "name": "Se-jeong",
+   "type": "Character",
+   "chunk": "1375646#1"
+  },
+  {
+   "name": "Infected",
+   "type": "Character",
+   "chunk": "1375646#1"
+  },
+  {
+   "name": "Small group of survivors",
+   "type": "Organization",
+   "chunk": "1375646#1"
+  },
+  {
+   "name": "masked killer",
+   "type": "Character",
+   "chunk": "1273221#0"
+  },
+  {
+   "name": "Core Four",
+   "type": "Organization",
+   "chunk": "1273221#0"
+  },
+  {
+   "name": "Empire",
+   "type": "Organization",
+   "chunk": "1228710#0"
+  },
+  {
+   "name": "Imperial warlords",
+   "type": "Organization",
+   "chunk": "1228710#0"
+  },
+  {
+   "name": "New Republic",
+   "type": "Organization",
+   "chunk": "1228710#0"
+  },
+  {
+   "name": "Rebellion",
+   "type": "Organization",
+   "chunk": "1228710#0"
+  },
+  {
+   "name": "Din Djarin",
+   "type": "Character",
+   "chunk": "1228710#0"
+  },
+  {
+   "name": "Din Djarin",
+   "type": "Character",
+   "chunk": "1228710#1"
+  },
+  {
+   "name": "Grogu",
+   "type": "Character",
+   "chunk": "1228710#1"
+  },
+  {
+   "name": "Avatar Aang",
+   "type": "Character",
+   "chunk": "980431#0"
+  },
+  {
+   "name": "Peter Parker",
+   "type": "Character",
+   "chunk": "634649#0"
+  },
+  {
+   "name": "Doctor Strange",
+   "type": "Character",
+   "chunk": "634649#0"
+  },
+  {
+   "name": "Riley",
+   "type": "Character",
+   "chunk": "150540#0"
+  },
+  {
+   "name": "Joy",
+   "type": "Character",
+   "chunk": "150540#0"
+  },
+  {
+   "name": "Fear",
+   "type": "Character",
+   "chunk": "150540#0"
+  },
+  {
+   "name": "Anger",
+   "type": "Character",
+   "chunk": "150540#0"
+  },
+  {
+   "name": "Disgust",
+   "type": "Character",
+   "chunk": "150540#0"
+  },
+  {
+   "name": "Sadness",
+   "type": "Character",
+   "chunk": "150540#0"
+  },
+  {
+   "name": "Emotions",
+   "type": "Organization",
+   "chunk": "150540#0"
+  },
+  {
+   "name": "Sadness",
+   "type": "Character",
+   "chunk": "150540#1"
+  },
+  {
+   "name": "Miguel",
+   "type": "Character",
+   "chunk": "354912#0"
+  },
+  {
+   "name": "Ernesto de la Cruz",
+   "type": "Character",
+   "chunk": "354912#0"
+  },
+  {
+   "name": "Miguel's family",
+   "type": "Organization",
+   "chunk": "354912#0"
+  },
+  {
+   "name": "Miguel",
+   "type": "Character",
+   "chunk": "354912#1"
+  },
+  {
+   "name": "Hector",
+   "type": "Character",
+   "chunk": "354912#1"
+  },
+  {
+   "name": "Miguel's family",
+   "type": "Organization",
+   "chunk": "354912#1"
+  },
+  {
+   "name": "Miguel",
+   "type": "Character",
+   "chunk": "354912#2"
+  },
+  {
+   "name": "Miguel's family",
+   "type": "Organization",
+   "chunk": "354912#2"
+  },
+  {
+   "name": "Fellowship of the Ring",
+   "type": "Organization",
+   "chunk": "122#0"
+  },
+  {
+   "name": "Forces of Light",
+   "type": "Organization",
+   "chunk": "122#0"
+  },
+  {
+   "name": "Forces of Dark",
+   "type": "Organization",
+   "chunk": "122#0"
+  },
+  {
+   "name": "Fellowship of the Ring",
+   "type": "Organization",
+   "chunk": "122#1"
+  },
+  {
+   "name": "Kings of Men",
+   "type": "Organization",
+   "chunk": "122#1"
+  },
+  {
+   "name": "Frodo",
+   "type": "Character",
+   "chunk": "122#1"
+  },
+  {
+   "name": "Sam",
+   "type": "Character",
+   "chunk": "122#1"
+  },
+  {
+   "name": "Frodo",
+   "type": "Character",
+   "chunk": "122#2"
+  },
+  {
+   "name": "Sam",
+   "type": "Character",
+   "chunk": "122#2"
+  },
+  {
+   "name": "Gollum",
+   "type": "Character",
+   "chunk": "122#2"
+  },
+  {
+   "name": "Mario",
+   "type": "Character",
+   "chunk": "502356#0"
+  },
+  {
+   "name": "Luigi",
+   "type": "Character",
+   "chunk": "502356#0"
+  },
+  {
+   "name": "Mario",
+   "type": "Character",
+   "chunk": "502356#1"
+  },
+  {
+   "name": "Luigi",
+   "type": "Character",
+   "chunk": "502356#1"
+  },
+  {
+   "name": "J. Robert Oppenheimer",
+   "type": "Character",
+   "chunk": "872585#0"
+  },
+  {
+   "name": "Paul Atreides",
+   "type": "Character",
+   "chunk": "693134#0"
+  },
+  {
+   "name": "Chani",
+   "type": "Character",
+   "chunk": "693134#0"
+  },
+  {
+   "name": "Fremen",
+   "type": "Organization",
+   "chunk": "693134#0"
+  },
+  {
+   "name": "Coraline",
+   "type": "Character",
+   "chunk": "14836#0"
+  },
+  {
+   "name": "Pete \"Maverick\" Mitchell",
+   "type": "Character",
+   "chunk": "361743#0"
+  },
+  {
+   "name": "Navy",
+   "type": "Organization",
+   "chunk": "361743#0"
+  },
+  {
+   "name": "TOP GUN",
+   "type": "Organization",
+   "chunk": "361743#0"
+  },
+  {
+   "name": "K",
+   "type": "Character",
+   "chunk": "335984#0"
+  },
+  {
+   "name": "LAPD",
+   "type": "Organization",
+   "chunk": "335984#0"
+  },
+  {
+   "name": "Rick Deckard",
+   "type": "Character",
+   "chunk": "335984#1"
+  },
+  {
+   "name": "LAPD",
+   "type": "Organization",
+   "chunk": "335984#1"
+  },
+  {
+   "name": "Chihiro",
+   "type": "Character",
+   "chunk": "129#0"
+  },
+  {
+   "name": "Beekeepers",
+   "type": "Organization",
+   "chunk": "866398#0"
+  },
+  {
+   "name": "Kara Zor-El",
+   "type": "Character",
+   "chunk": "1081003#0"
+  },
+  {
+   "name": "Wicked Witch",
+   "type": "Character",
+   "chunk": "967941#0"
+  },
+  {
+   "name": "Glinda",
+   "type": "Character",
+   "chunk": "967941#0"
+  },
+  {
+   "name": "Elphaba",
+   "type": "Character",
+   "chunk": "967941#0"
+  },
+  {
+   "name": "Alan Turing",
+   "type": "Character",
+   "chunk": "205596#0"
+  },
+  {
+   "name": "Government Code and Cypher School",
+   "type": "Organization",
+   "chunk": "205596#0"
+  },
+  {
+   "name": "Government Code and Cypher School",
+   "type": "Organization",
+   "chunk": "205596#1"
+  },
+  {
+   "name": "Wade Wilson",
+   "type": "Character",
+   "chunk": "533535#0"
+  },
+  {
+   "name": "Deadpool",
+   "type": "Character",
+   "chunk": "533535#0"
+  },
+  {
+   "name": "Wolverine",
+   "type": "Character",
+   "chunk": "533535#0"
+  },
+  {
+   "name": "Tony Stark",
+   "type": "Character",
+   "chunk": "99861#0"
+  },
+  {
+   "name": "Earth’s Mightiest Heroes",
+   "type": "Organization",
+   "chunk": "99861#0"
+  },
+  {
+   "name": "Ultron",
+   "type": "Character",
+   "chunk": "99861#0"
+  },
+  {
+   "name": "Ultron",
+   "type": "Character",
+   "chunk": "99861#1"
+  },
+  {
+   "name": "The Avengers",
+   "type": "Organization",
+   "chunk": "99861#1"
+  },
+  {
+   "name": "Noah",
+   "type": "Character",
+   "chunk": "1010581#0"
+  },
+  {
+   "name": "William Leister",
+   "type": "Character",
+   "chunk": "1010581#0"
+  },
+  {
+   "name": "Rafaela",
+   "type": "Character",
+   "chunk": "1010581#0"
+  },
+  {
+   "name": "Noah",
+   "type": "Character",
+   "chunk": "1010581#1"
+  },
+  {
+   "name": "Nick",
+   "type": "Character",
+   "chunk": "1010581#1"
+  },
+  {
+   "name": "Nick Fury",
+   "type": "Character",
+   "chunk": "24428#0"
+  },
+  {
+   "name": "S.H.I.E.L.D.",
+   "type": "Organization",
+   "chunk": "24428#0"
+  },
+  {
+   "name": "Cobb",
+   "type": "Character",
+   "chunk": "27205#0"
+  },
+  {
+   "name": "Katniss",
+   "type": "Character",
+   "chunk": "131631#0"
+  },
+  {
+   "name": "District 13",
+   "type": "Organization",
+   "chunk": "131631#0"
+  },
+  {
+   "name": "the Capitol",
+   "type": "Organization",
+   "chunk": "131631#0"
+  },
+  {
+   "name": "the rebellion",
+   "type": "Organization",
+   "chunk": "131631#0"
+  },
+  {
+   "name": "Panem",
+   "type": "Organization",
+   "chunk": "131631#1"
+  },
+  {
+   "name": "Peter Quill",
+   "type": "Character",
+   "chunk": "447365#0"
+  },
+  {
+   "name": "Gamora",
+   "type": "Character",
+   "chunk": "447365#0"
+  },
+  {
+   "name": "The Guardians",
+   "type": "Organization",
+   "chunk": "447365#1"
+  },
+  {
+   "name": "Gru",
+   "type": "Character",
+   "chunk": "20352#0"
+  },
+  {
+   "name": "Margo",
+   "type": "Character",
+   "chunk": "20352#0"
+  },
+  {
+   "name": "Edith",
+   "type": "Character",
+   "chunk": "20352#0"
+  },
+  {
+   "name": "Agnes",
+   "type": "Character",
+   "chunk": "20352#0"
+  },
+  {
+   "name": "George Hardy",
+   "type": "Character",
+   "chunk": "1301421#0"
+  },
+  {
+   "name": "the sheep",
+   "type": "Character",
+   "chunk": "1301421#0"
+  },
+  {
+   "name": "Emperor Marcus Aurelius",
+   "type": "Character",
+   "chunk": "98#0"
+  },
+  {
+   "name": "Maximus",
+   "type": "Character",
+   "chunk": "98#0"
+  },
+  {
+   "name": "the devious son",
+   "type": "Character",
+   "chunk": "98#0"
+  },
+  {
+   "name": "Mabel",
+   "type": "Character",
+   "chunk": "1327819#0"
+  },
+  {
+   "name": "Ed Warren",
+   "type": "Character",
+   "chunk": "138843#0"
+  },
+  {
+   "name": "Lorraine Warren",
+   "type": "Character",
+   "chunk": "138843#0"
+  },
+  {
+   "name": "The Warrens",
+   "type": "Organization",
+   "chunk": "138843#0"
+  },
+  {
+   "name": "Optimus Prime",
+   "type": "Character",
+   "chunk": "698687#0"
+  },
+  {
+   "name": "Megatron",
+   "type": "Character",
+   "chunk": "698687#0"
+  },
+  {
+   "name": "Paul Atreides",
+   "type": "Character",
+   "chunk": "438631#0"
+  },
+  {
+   "name": "Batman",
+   "type": "Character",
+   "chunk": "155#0"
+  },
+  {
+   "name": "Lt. Jim Gordon",
+   "type": "Character",
+   "chunk": "155#0"
+  },
+  {
+   "name": "Harvey Dent",
+   "type": "Character",
+   "chunk": "155#0"
+  },
+  {
+   "name": "Joker",
+   "type": "Character",
+   "chunk": "155#1"
+  },
+  {
+   "name": "young woman from the Midwest",
+   "type": "Character",
+   "chunk": "350#0"
+  },
+  {
+   "name": "editor-in-chief of a major fashion magazine",
+   "type": "Character",
+   "chunk": "350#0"
+  },
+  {
+   "name": "Mario",
+   "type": "Character",
+   "chunk": "1226863#0"
+  },
+  {
+   "name": "Luigi",
+   "type": "Character",
+   "chunk": "1226863#0"
+  },
+  {
+   "name": "Bowser",
+   "type": "Character",
+   "chunk": "1226863#0"
+  },
+  {
+   "name": "Princess Peach",
+   "type": "Character",
+   "chunk": "1226863#0"
+  },
+  {
+   "name": "Bowser Jr.",
+   "type": "Character",
+   "chunk": "1226863#0"
+  },
+  {
+   "name": "major fashion magazine",
+   "type": "Organization",
+   "chunk": "350#0"
+  },
+  {
+   "name": "Harry Potter",
+   "type": "Character",
+   "chunk": "672#0"
+  },
+  {
+   "name": "Hogwarts",
+   "type": "Organization",
+   "chunk": "672#0"
+  },
+  {
+   "name": "Harry Potter",
+   "type": "Character",
+   "chunk": "672#1"
+  },
+  {
+   "name": "Ron",
+   "type": "Character",
+   "chunk": "672#1"
+  },
+  {
+   "name": "Hermione",
+   "type": "Character",
+   "chunk": "672#1"
+  },
+  {
+   "name": "Hogwarts",
+   "type": "Organization",
+   "chunk": "672#1"
+  },
+  {
+   "name": "Tony Stark",
+   "type": "Character",
+   "chunk": "10138#0"
+  },
+  {
+   "name": "the government",
+   "type": "Organization",
+   "chunk": "10138#0"
+  },
+  {
+   "name": "the military",
+   "type": "Organization",
+   "chunk": "10138#0"
+  },
+  {
+   "name": "Stark",
+   "type": "Character",
+   "chunk": "10138#1"
+  },
+  {
+   "name": "Pepper Potts",
+   "type": "Character",
+   "chunk": "10138#1"
+  },
+  {
+   "name": "James 'Rhodey' Rhodes",
+   "type": "Character",
+   "chunk": "10138#1"
+  },
+  {
+   "name": "the military",
+   "type": "Organization",
+   "chunk": "10138#1"
+  },
+  {
+   "name": "Jake",
+   "type": "Character",
+   "chunk": "76600#0"
+  },
+  {
+   "name": "Neytiri",
+   "type": "Character",
+   "chunk": "76600#0"
+  },
+  {
+   "name": "Sully family",
+   "type": "Organization",
+   "chunk": "76600#0"
+  },
+  {
+   "name": "Shrek",
+   "type": "Character",
+   "chunk": "10192#0"
+  },
+  {
+   "name": "Rumpelstiltskin",
+   "type": "Character",
+   "chunk": "10192#0"
+  },
+  {
+   "name": "Fiona",
+   "type": "Character",
+   "chunk": "10192#0"
+  },
+  {
+   "name": "Steve",
+   "type": "Character",
+   "chunk": "950387#1"
+  },
+  {
+   "name": "Sophie",
+   "type": "Character",
+   "chunk": "4935#0"
+  },
+  {
+   "name": "Howl",
+   "type": "Character",
+   "chunk": "4935#0"
+  },
+  {
+   "name": "Tanjiro",
+   "type": "Character",
+   "chunk": "1311031#0"
+  },
+  {
+   "name": "Nezuko",
+   "type": "Character",
+   "chunk": "1311031#0"
+  },
+  {
+   "name": "Muzan Kibutsuji",
+   "type": "Character",
+   "chunk": "1311031#0"
+  },
+  {
+   "name": "Galactus",
+   "type": "Character",
+   "chunk": "617126#0"
+  },
+  {
+   "name": "Demon Slayer Corps",
+   "type": "Organization",
+   "chunk": "1311031#0"
+  },
+  {
+   "name": "Hashira",
+   "type": "Organization",
+   "chunk": "1311031#0"
+  },
+  {
+   "name": "Upper Rank demons",
+   "type": "Organization",
+   "chunk": "1311031#0"
+  },
+  {
+   "name": "Marvel's First Family",
+   "type": "Organization",
+   "chunk": "617126#0"
+  },
+  {
+   "name": "Galactus",
+   "type": "Character",
+   "chunk": "617126#1"
+  },
+  {
+   "name": "Silver Surfer",
+   "type": "Character",
+   "chunk": "617126#1"
+  },
+  {
+   "name": "Prince Adam",
+   "type": "Character",
+   "chunk": "454639#0"
+  },
+  {
+   "name": "Skeletor",
+   "type": "Character",
+   "chunk": "454639#0"
+  },
+  {
+   "name": "Adam",
+   "type": "Character",
+   "chunk": "454639#1"
+  },
+  {
+   "name": "He-Man",
+   "type": "Character",
+   "chunk": "454639#1"
+  },
+  {
+   "name": "Teela",
+   "type": "Character",
+   "chunk": "454639#1"
+  },
+  {
+   "name": "Duncan/Man-At-Arms",
+   "type": "Character",
+   "chunk": "454639#1"
+  },
+  {
+   "name": "Mei",
+   "type": "Character",
+   "chunk": "508947#0"
+  },
+  {
+   "name": "McCall",
+   "type": "Character",
+   "chunk": "156022#0"
+  },
+  {
+   "name": "Teri",
+   "type": "Character",
+   "chunk": "156022#0"
+  },
+  {
+   "name": "Russian gangsters",
+   "type": "Organization",
+   "chunk": "156022#0"
+  },
+  {
+   "name": "McCall",
+   "type": "Character",
+   "chunk": "156022#1"
+  },
+  {
+   "name": "Russian gangsters",
+   "type": "Organization",
+   "chunk": "156022#1"
+  },
+  {
+   "name": "McCall",
+   "type": "Character",
+   "chunk": "156022#2"
+  },
+  {
+   "name": "McCall",
+   "type": "Character",
+   "chunk": "156022#3"
+  },
+  {
+   "name": "Captain Jack Sparrow",
+   "type": "Character",
+   "chunk": "285#0"
+  },
+  {
+   "name": "Davy Jones",
+   "type": "Character",
+   "chunk": "285#0"
+  },
+  {
+   "name": "Will Turner",
+   "type": "Character",
+   "chunk": "285#0"
+  },
+  {
+   "name": "Elizabeth Swann",
+   "type": "Character",
+   "chunk": "285#0"
+  },
+  {
+   "name": "Captain Barbossa",
+   "type": "Character",
+   "chunk": "285#0"
+  },
+  {
+   "name": "East India Trading Company",
+   "type": "Organization",
+   "chunk": "285#0"
+  },
+  {
+   "name": "Lord Cutler Beckett",
+   "type": "Character",
+   "chunk": "285#1"
+  },
+  {
+   "name": "Davy Jones",
+   "type": "Character",
+   "chunk": "285#1"
+  },
+  {
+   "name": "East India Trading Company",
+   "type": "Organization",
+   "chunk": "285#1"
+  },
+  {
+   "name": "Pirate Lords",
+   "type": "Organization",
+   "chunk": "285#1"
+  },
+  {
+   "name": "Pirate lords",
+   "type": "Organization",
+   "chunk": "285#2"
+  },
+  {
+   "name": "Zora Bennett",
+   "type": "Character",
+   "chunk": "1234821#0"
+  },
+  {
+   "name": "skilled team",
+   "type": "Organization",
+   "chunk": "1234821#0"
+  },
+  {
+   "name": "Zora Bennett",
+   "type": "Character",
+   "chunk": "1234821#1"
+  },
+  {
+   "name": "civilian family",
+   "type": "Organization",
+   "chunk": "1234821#1"
+  },
+  {
+   "name": "Becky",
+   "type": "Character",
+   "chunk": "985939#0"
+  },
+  {
+   "name": "Hunter",
+   "type": "Character",
+   "chunk": "985939#0"
+  },
+  {
+   "name": "Becky",
+   "type": "Character",
+   "chunk": "985939#1"
+  },
+  {
+   "name": "Hunter",
+   "type": "Character",
+   "chunk": "985939#1"
+  },
+  {
+   "name": "Harry Potter",
+   "type": "Character",
+   "chunk": "674#0"
+  },
+  {
+   "name": "Voldemort",
+   "type": "Character",
+   "chunk": "674#0"
+  },
+  {
+   "name": "Maximus",
+   "type": "Character",
+   "chunk": "558449#0"
+  },
+  {
+   "name": "Lucius",
+   "type": "Character",
+   "chunk": "558449#0"
+  },
+  {
+   "name": "Rome",
+   "type": "Organization",
+   "chunk": "558449#0"
+  },
+  {
+   "name": "Lucius",
+   "type": "Character",
+   "chunk": "558449#1"
+  },
+  {
+   "name": "tyrannical Emperors",
+   "type": "Character",
+   "chunk": "558449#1"
+  },
+  {
+   "name": "Rome",
+   "type": "Organization",
+   "chunk": "558449#1"
+  },
+  {
+   "name": "Empire",
+   "type": "Organization",
+   "chunk": "558449#1"
+  },
+  {
+   "name": "Gru",
+   "type": "Character",
+   "chunk": "93456#0"
+  },
+  {
+   "name": "Anti-Villain League",
+   "type": "Organization",
+   "chunk": "93456#0"
+  },
+  {
+   "name": "Macau Police",
+   "type": "Organization",
+   "chunk": "1419406#0"
+  },
+  {
+   "name": "Harry Potter",
+   "type": "Character",
+   "chunk": "673#0"
+  },
+  {
+   "name": "Sirius Black",
+   "type": "Character",
+   "chunk": "673#0"
+  },
+  {
+   "name": "Hogwarts",
+   "type": "Organization",
+   "chunk": "673#0"
+  },
+  {
+   "name": "Alice",
+   "type": "Character",
+   "chunk": "1212763#0"
+  },
+  {
+   "name": "the family (descendants of a leading researcher on demonic possession)",
+   "type": "Organization",
+   "chunk": "1212763#0"
+  },
+  {
+   "name": "Gwen Stacy",
+   "type": "Character",
+   "chunk": "569094#0"
+  },
+  {
+   "name": "Spider-Man",
+   "type": "Character",
+   "chunk": "569094#0"
+  },
+  {
+   "name": "Spider Society",
+   "type": "Organization",
+   "chunk": "569094#0"
+  },
+  {
+   "name": "Miles",
+   "type": "Character",
+   "chunk": "569094#1"
+  },
+  {
+   "name": "Other Spiders",
+   "type": "Character",
+   "chunk": "569094#1"
+  },
+  {
+   "name": "Manny",
+   "type": "Character",
+   "chunk": "8355#0"
+  },
+  {
+   "name": "Sid",
+   "type": "Character",
+   "chunk": "8355#0"
+  },
+  {
+   "name": "Diego",
+   "type": "Character",
+   "chunk": "8355#0"
+  },
+  {
+   "name": "Dinosaurs",
+   "type": "Organization",
+   "chunk": "8355#0"
+  },
+  {
+   "name": "Manny",
+   "type": "Character",
+   "chunk": "57800#0"
+  },
+  {
+   "name": "Diego",
+   "type": "Character",
+   "chunk": "57800#0"
+  },
+  {
+   "name": "Sid",
+   "type": "Character",
+   "chunk": "57800#0"
+  },
+  {
+   "name": "Pirates",
+   "type": "Character",
+   "chunk": "57800#0"
+  },
+  {
+   "name": "Sea Creatures",
+   "type": "Organization",
+   "chunk": "57800#0"
+  },
+  {
+   "name": "Rumi",
+   "type": "Character",
+   "chunk": "803796#0"
+  },
+  {
+   "name": "Mira",
+   "type": "Character",
+   "chunk": "803796#0"
+  },
+  {
+   "name": "Zoey",
+   "type": "Character",
+   "chunk": "803796#0"
+  },
+  {
+   "name": "Doctor Strange",
+   "type": "Character",
+   "chunk": "453395#0"
+  },
+  {
+   "name": "Millie Calloway",
+   "type": "Character",
+   "chunk": "1368166#0"
+  },
+  {
+   "name": "Nina",
+   "type": "Character",
+   "chunk": "1368166#0"
+  },
+  {
+   "name": "Andrew Winchester",
+   "type": "Character",
+   "chunk": "1368166#0"
+  },
+  {
+   "name": "Michael Jackson",
+   "type": "Character",
+   "chunk": "936075#0"
+  },
+  {
+   "name": "Jackson Five",
+   "type": "Organization",
+   "chunk": "936075#0"
+  },
+  {
+   "name": "Harry Potter",
+   "type": "Character",
+   "chunk": "12445#0"
+  },
+  {
+   "name": "Ron",
+   "type": "Character",
+   "chunk": "12445#0"
+  },
+  {
+   "name": "Hermione",
+   "type": "Character",
+   "chunk": "12445#0"
+  },
+  {
+   "name": "Voldemort",
+   "type": "Character",
+   "chunk": "12445#0"
+  },
+  {
+   "name": "Harry Potter",
+   "type": "Character",
+   "chunk": "12445#1"
+  },
+  {
+   "name": "Voldemort",
+   "type": "Character",
+   "chunk": "12445#1"
+  },
+  {
+   "name": "combat engineer",
+   "type": "Character",
+   "chunk": "1265609#0"
+  },
+  {
+   "name": "giant otherworldly killing machine",
+   "type": "Character",
+   "chunk": "1265609#0"
+  },
+  {
+   "name": "Army Rangers",
+   "type": "Organization",
+   "chunk": "1265609#0"
+  },
+  {
+   "name": "12-year-old boy",
+   "type": "Character",
+   "chunk": "73723#0"
+  },
+  {
+   "name": "girl of his dreams",
+   "type": "Character",
+   "chunk": "73723#0"
+  },
+  {
+   "name": "Lorax",
+   "type": "Character",
+   "chunk": "73723#0"
+  },
+  {
+   "name": "The Lorax",
+   "type": "Character",
+   "chunk": "73723#1"
+  },
+  {
+   "name": "Ben Richards",
+   "type": "Character",
+   "chunk": "798645#0"
+  },
+  {
+   "name": "The Running Man's producer",
+   "type": "Character",
+   "chunk": "798645#0"
+  },
+  {
+   "name": "The Running Man",
+   "type": "Organization",
+   "chunk": "798645#0"
+  },
+  {
+   "name": "the Hunters",
+   "type": "Organization",
+   "chunk": "798645#1"
+  },
+  {
+   "name": "Young Predator",
+   "type": "Character",
+   "chunk": "1242898#0"
+  },
+  {
+   "name": "Damaged Android",
+   "type": "Character",
+   "chunk": "1242898#0"
+  },
+  {
+   "name": "Predator Clan",
+   "type": "Organization",
+   "chunk": "1242898#0"
+  },
+  {
+   "name": "Harley Quinn",
+   "type": "Character",
+   "chunk": "436969#0"
+  },
+  {
+   "name": "Bloodsport",
+   "type": "Character",
+   "chunk": "436969#0"
+  },
+  {
+   "name": "Peacemaker",
+   "type": "Character",
+   "chunk": "436969#0"
+  },
+  {
+   "name": "Task Force X",
+   "type": "Organization",
+   "chunk": "436969#0"
+  },
+  {
+   "name": "Belle Reve prison",
+   "type": "Organization",
+   "chunk": "436969#0"
+  },
+  {
+   "name": "Officer Judy Hopps",
+   "type": "Character",
+   "chunk": "269149#0"
+  },
+  {
+   "name": "Nick Wilde",
+   "type": "Character",
+   "chunk": "269149#0"
+  },
+  {
+   "name": "Zootopia's police force",
+   "type": "Organization",
+   "chunk": "269149#0"
+  },
+  {
+   "name": "King of Far Far Away",
+   "type": "Character",
+   "chunk": "810#0"
+  },
+  {
+   "name": "Shrek",
+   "type": "Character",
+   "chunk": "810#0"
+  },
+  {
+   "name": "Fiona",
+   "type": "Character",
+   "chunk": "810#0"
+  },
+  {
+   "name": "Far Far Away",
+   "type": "Organization",
+   "chunk": "810#0"
+  },
+  {
+   "name": "Donkey",
+   "type": "Character",
+   "chunk": "810#1"
+  },
+  {
+   "name": "Scheming Raccoon",
+   "type": "Character",
+   "chunk": "7518#0"
+  },
+  {
+   "name": "Mismatched Family of Forest Creatures",
+   "type": "Organization",
+   "chunk": "7518#0"
+  },
+  {
+   "name": "Johnny Cage",
+   "type": "Character",
+   "chunk": "931285#0"
+  },
+  {
+   "name": "Shao Kahn",
+   "type": "Character",
+   "chunk": "931285#0"
+  },
+  {
+   "name": "Earthrealm",
+   "type": "Organization",
+   "chunk": "931285#0"
+  },
+  {
+   "name": "Jonny",
+   "type": "Character",
+   "chunk": "1168190#0"
+  },
+  {
+   "name": "James",
+   "type": "Character",
+   "chunk": "1168190#0"
+  },
+  {
+   "name": "their father",
+   "type": "Character",
+   "chunk": "1168190#0"
+  },
+  {
+   "name": "their family",
+   "type": "Organization",
+   "chunk": "1168190#0"
+  },
+  {
+   "name": "Peter Parker",
+   "type": "Character",
+   "chunk": "557#0"
+  },
+  {
+   "name": "Oscorp",
+   "type": "Organization",
+   "chunk": "557#0"
+  },
+  {
+   "name": "Superman",
+   "type": "Character",
+   "chunk": "1061474#0"
+  },
+  {
+   "name": "Clark Kent",
+   "type": "Character",
+   "chunk": "1061474#0"
+  },
+  {
+   "name": "Kryptonians",
+   "type": "Organization",
+   "chunk": "1061474#0"
+  },
+  {
+   "name": "Balian",
+   "type": "Character",
+   "chunk": "1495#0"
+  },
+  {
+   "name": "his wife",
+   "type": "Character",
+   "chunk": "1495#0"
+  },
+  {
+   "name": "T'Challa",
+   "type": "Character",
+   "chunk": "284054#0"
+  },
+  {
+   "name": "Wakanda",
+   "type": "Organization",
+   "chunk": "284054#0"
+  },
+  {
+   "name": "T'Challa",
+   "type": "Character",
+   "chunk": "284054#1"
+  },
+  {
+   "name": "Nakia",
+   "type": "Character",
+   "chunk": "284054#1"
+  },
+  {
+   "name": "queen-mother",
+   "type": "Character",
+   "chunk": "284054#1"
+  },
+  {
+   "name": "princess-kid sister",
+   "type": "Character",
+   "chunk": "284054#1"
+  },
+  {
+   "name": "Dora Milaje",
+   "type": "Organization",
+   "chunk": "284054#1"
+  },
+  {
+   "name": "American secret agent",
+   "type": "Character",
+   "chunk": "284054#1"
+  },
+  {
+   "name": "princess-kid sister",
+   "type": "Character",
+   "chunk": "284054#2"
+  },
+  {
+   "name": "Dora Milaje",
+   "type": "Organization",
+   "chunk": "284054#2"
+  },
+  {
+   "name": "American secret agent",
+   "type": "Character",
+   "chunk": "284054#2"
+  },
+  {
+   "name": "Wakanda",
+   "type": "Organization",
+   "chunk": "284054#2"
+  },
+  {
+   "name": "Eddie Brock",
+   "type": "Character",
+   "chunk": "580489#0"
+  },
+  {
+   "name": "alien symbiote",
+   "type": "Character",
+   "chunk": "580489#0"
+  },
+  {
+   "name": "Carnage",
+   "type": "Character",
+   "chunk": "580489#0"
+  },
+  {
+   "name": "Cletus Kasady",
+   "type": "Character",
+   "chunk": "580489#0"
+  },
+  {
+   "name": "Andy Sachs",
+   "type": "Character",
+   "chunk": "1314481#0"
+  },
+  {
+   "name": "Miranda Priestly",
+   "type": "Character",
+   "chunk": "1314481#0"
+  },
+  {
+   "name": "Runway",
+   "type": "Organization",
+   "chunk": "1314481#0"
+  },
+  {
+   "name": "Emily Charlton",
+   "type": "Character",
+   "chunk": "1314481#0"
+  },
+  {
+   "name": "luxury brand",
+   "type": "Organization",
+   "chunk": "1314481#0"
+  },
+  {
+   "name": "Baymax",
+   "type": "Character",
+   "chunk": "177572#0"
+  },
+  {
+   "name": "Hiro Hamada",
+   "type": "Character",
+   "chunk": "177572#0"
+  },
+  {
+   "name": "Hiccup",
+   "type": "Character",
+   "chunk": "82702#0"
+  },
+  {
+   "name": "Toothless",
+   "type": "Character",
+   "chunk": "82702#0"
+  },
+  {
+   "name": "Vikings of Berk",
+   "type": "Organization",
+   "chunk": "82702#0"
+  },
+  {
+   "name": "dragons",
+   "type": "Organization",
+   "chunk": "82702#0"
+  },
+  {
+   "name": "Drago Bludvist",
+   "type": "Character",
+   "chunk": "82702#1"
+  },
+  {
+   "name": "Hiccup",
+   "type": "Character",
+   "chunk": "82702#1"
+  },
+  {
+   "name": "Hiccup",
+   "type": "Character",
+   "chunk": "82702#2"
+  },
+  {
+   "name": "Toothless",
+   "type": "Character",
+   "chunk": "82702#2"
+  },
+  {
+   "name": "Captain Jack Sparrow",
+   "type": "Character",
+   "chunk": "58#0"
+  },
+  {
+   "name": "Davy Jones",
+   "type": "Character",
+   "chunk": "58#0"
+  },
+  {
+   "name": "Captain Jack Sparrow",
+   "type": "Character",
+   "chunk": "58#1"
+  },
+  {
+   "name": "Davy Jones",
+   "type": "Character",
+   "chunk": "58#1"
+  },
+  {
+   "name": "Will Turner",
+   "type": "Character",
+   "chunk": "58#1"
+  },
+  {
+   "name": "Elizabeth Swann",
+   "type": "Character",
+   "chunk": "58#1"
+  },
+  {
+   "name": "Will Turner",
+   "type": "Character",
+   "chunk": "58#2"
+  },
+  {
+   "name": "Elizabeth Swann",
+   "type": "Character",
+   "chunk": "58#2"
+  },
+  {
+   "name": "Captain Jack Sparrow",
+   "type": "Character",
+   "chunk": "58#2"
+  },
+  {
+   "name": "Dom Toretto",
+   "type": "Character",
+   "chunk": "385687#0"
+  },
+  {
+   "name": "Toretto family",
+   "type": "Organization",
+   "chunk": "385687#0"
+  },
+  {
+   "name": "Toretto family",
+   "type": "Organization",
+   "chunk": "385687#1"
+  },
+  {
+   "name": "Dom Toretto",
+   "type": "Character",
+   "chunk": "385687#1"
+  },
+  {
+   "name": "Marcus Copeland",
+   "type": "Character",
+   "chunk": "12153#0"
+  },
+  {
+   "name": "Kevin Copeland",
+   "type": "Character",
+   "chunk": "12153#0"
+  },
+  {
+   "name": "the socialites",
+   "type": "Character",
+   "chunk": "12153#0"
+  },
+  {
+   "name": "FBI",
+   "type": "Organization",
+   "chunk": "12153#0"
+  },
+  {
+   "name": "Marcus Copeland",
+   "type": "Character",
+   "chunk": "12153#1"
+  },
+  {
+   "name": "Kevin Copeland",
+   "type": "Character",
+   "chunk": "12153#1"
+  },
+  {
+   "name": "the sisters",
+   "type": "Character",
+   "chunk": "12153#1"
+  },
+  {
+   "name": "a small woodland creature",
+   "type": "Character",
+   "chunk": "1007757#0"
+  },
+  {
+   "name": "a majestic bird",
+   "type": "Character",
+   "chunk": "1007757#0"
+  },
+  {
+   "name": "the Valley",
+   "type": "Organization",
+   "chunk": "1007757#0"
+  },
+  {
+   "name": "their species",
+   "type": "Organization",
+   "chunk": "1007757#1"
+  },
+  {
+   "name": "the entire valley",
+   "type": "Organization",
+   "chunk": "1007757#1"
+  },
+  {
+   "name": "Tony Stark",
+   "type": "Character",
+   "chunk": "68721#0"
+  },
+  {
+   "name": "the Mandarin",
+   "type": "Character",
+   "chunk": "68721#0"
+  },
+  {
+   "name": "Arlo",
+   "type": "Character",
+   "chunk": "105864#0"
+  },
+  {
+   "name": "Apatosaurus",
+   "type": "Organization",
+   "chunk": "105864#0"
+  },
+  {
+   "name": "Shang-Chi",
+   "type": "Character",
+   "chunk": "566525#0"
+  },
+  {
+   "name": "Ten Rings",
+   "type": "Organization",
+   "chunk": "566525#0"
+  },
+  {
+   "name": "Los Angeles cash truck company",
+   "type": "Organization",
+   "chunk": "637649#0"
+  },
+  {
+   "name": "Furiosa",
+   "type": "Character",
+   "chunk": "786892#0"
+  },
+  {
+   "name": "Dementus",
+   "type": "Character",
+   "chunk": "786892#0"
+  },
+  {
+   "name": "Green Place of Many Mothers",
+   "type": "Organization",
+   "chunk": "786892#0"
+  },
+  {
+   "name": "biker horde",
+   "type": "Organization",
+   "chunk": "786892#0"
+  },
+  {
+   "name": "Immortan Joe",
+   "type": "Character",
+   "chunk": "786892#1"
+  },
+  {
+   "name": "Dementus",
+   "type": "Character",
+   "chunk": "786892#1"
+  },
+  {
+   "name": "Furiosa",
+   "type": "Character",
+   "chunk": "786892#1"
+  },
+  {
+   "name": "Citadel",
+   "type": "Organization",
+   "chunk": "786892#1"
+  },
+  {
+   "name": "Osage Nation",
+   "type": "Organization",
+   "chunk": "466420#0"
+  },
+  {
+   "name": "FBI",
+   "type": "Organization",
+   "chunk": "466420#0"
+  },
+  {
+   "name": "Lt. Aldo Raine",
+   "type": "Character",
+   "chunk": "16869#0"
+  },
+  {
+   "name": "The Basterds",
+   "type": "Organization",
+   "chunk": "16869#0"
+  },
+  {
+   "name": "Third Reich",
+   "type": "Organization",
+   "chunk": "16869#0"
+  },
+  {
+   "name": "French-Jewish teenage girl",
+   "type": "Character",
+   "chunk": "16869#1"
+  },
+  {
+   "name": "Sulley",
+   "type": "Character",
+   "chunk": "585#0"
+  },
+  {
+   "name": "Mike Wazowski",
+   "type": "Character",
+   "chunk": "585#0"
+  },
+  {
+   "name": "Monsters, Inc.",
+   "type": "Organization",
+   "chunk": "585#0"
+  },
+  {
+   "name": "Boo",
+   "type": "Character",
+   "chunk": "585#0"
+  },
+  {
+   "name": "Sulley",
+   "type": "Character",
+   "chunk": "585#1"
+  },
+  {
+   "name": "Mike Wazowski",
+   "type": "Character",
+   "chunk": "585#1"
+  },
+  {
+   "name": "Eddie",
+   "type": "Character",
+   "chunk": "912649#0"
+  },
+  {
+   "name": "Venom",
+   "type": "Character",
+   "chunk": "912649#0"
+  },
+  {
+   "name": "Katherine G. Johnson",
+   "type": "Character",
+   "chunk": "381284#0"
+  },
+  {
+   "name": "Dorothy Vaughan",
+   "type": "Character",
+   "chunk": "381284#0"
+  },
+  {
+   "name": "Mary Jackson",
+   "type": "Character",
+   "chunk": "381284#0"
+  },
+  {
+   "name": "NASA",
+   "type": "Organization",
+   "chunk": "381284#0"
+  },
+  {
+   "name": "John Glenn",
+   "type": "Character",
+   "chunk": "381284#0"
+  },
+  {
+   "name": "Moana",
+   "type": "Character",
+   "chunk": "1241982#0"
+  },
+  {
+   "name": "Maui",
+   "type": "Character",
+   "chunk": "1241982#0"
+  },
+  {
+   "name": "wayfinding ancestors",
+   "type": "Organization",
+   "chunk": "1241982#0"
+  },
+  {
+   "name": "new crew",
+   "type": "Organization",
+   "chunk": "1241982#0"
+  },
+  {
+   "name": "Frodo Baggins",
+   "type": "Character",
+   "chunk": "120#0"
+  },
+  {
+   "name": "Bilbo",
+   "type": "Character",
+   "chunk": "120#0"
+  },
+  {
+   "name": "fellowship",
+   "type": "Organization",
+   "chunk": "120#0"
+  },
+  {
+   "name": "John Wick",
+   "type": "Character",
+   "chunk": "324552#0"
+  },
+  {
+   "name": "assassins' guild",
+   "type": "Organization",
+   "chunk": "324552#0"
+  },
+  {
+   "name": "Desmond T. Doss",
+   "type": "Character",
+   "chunk": "324786#0"
+  },
+  {
+   "name": "American Army",
+   "type": "Organization",
+   "chunk": "324786#0"
+  },
+  {
+   "name": "Sonic",
+   "type": "Character",
+   "chunk": "939243#0"
+  },
+  {
+   "name": "Knuckles",
+   "type": "Character",
+   "chunk": "939243#0"
+  },
+  {
+   "name": "Tails",
+   "type": "Character",
+   "chunk": "939243#0"
+  },
+  {
+   "name": "Shadow",
+   "type": "Character",
+   "chunk": "939243#0"
+  },
+  {
+   "name": "Team Sonic",
+   "type": "Organization",
+   "chunk": "939243#0"
+  },
+  {
+   "name": "Sonic",
+   "type": "Character",
+   "chunk": "939243#1"
+  },
+  {
+   "name": "Shadow",
+   "type": "Character",
+   "chunk": "939243#1"
+  },
+  {
+   "name": "young Shaolin follower",
+   "type": "Character",
+   "chunk": "11770#0"
+  },
+  {
+   "name": "discouraged brothers",
+   "type": "Character",
+   "chunk": "11770#0"
+  },
+  {
+   "name": "soccer team",
+   "type": "Organization",
+   "chunk": "11770#0"
+  },
+  {
+   "name": "Shaolin",
+   "type": "Organization",
+   "chunk": "11770#0"
+  },
+  {
+   "name": "two estranged sisters",
+   "type": "Character",
+   "chunk": "713704#0"
+  },
+  {
+   "name": "flesh-possessing demons",
+   "type": "Character",
+   "chunk": "713704#0"
+  },
+  {
+   "name": "family",
+   "type": "Organization",
+   "chunk": "713704#0"
+  },
+  {
+   "name": "Tony Stark",
+   "type": "Character",
+   "chunk": "1726#0"
+  },
+  {
+   "name": "man",
+   "type": "Character",
+   "chunk": "1290821#0"
+  },
+  {
+   "name": "young girl",
+   "type": "Character",
+   "chunk": "1290821#0"
+  },
+  {
+   "name": "enemies tied to his past",
+   "type": "Character",
+   "chunk": "1290821#0"
+  },
+  {
+   "name": "Marty Mauser",
+   "type": "Character",
+   "chunk": "1317288#0"
+  },
+  {
+   "name": "Stella",
+   "type": "Character",
+   "chunk": "417384#0"
+  },
+  {
+   "name": "school bully",
+   "type": "Character",
+   "chunk": "417384#0"
+  },
+  {
+   "name": "Bellows family",
+   "type": "Organization",
+   "chunk": "417384#0"
+  },
+  {
+   "name": "Bellows family",
+   "type": "Organization",
+   "chunk": "417384#1"
+  },
+  {
+   "name": "Eve Macarro",
+   "type": "Character",
+   "chunk": "541671#0"
+  },
+  {
+   "name": "Ruska Roma",
+   "type": "Organization",
+   "chunk": "541671#0"
+  },
+  {
+   "name": "Teddy Daniels",
+   "type": "Character",
+   "chunk": "11324#0"
+  },
+  {
+   "name": "patient",
+   "type": "Character",
+   "chunk": "11324#0"
+  },
+  {
+   "name": "mysterious doctor",
+   "type": "Character",
+   "chunk": "11324#0"
+  },
+  {
+   "name": "U.S. Marshal",
+   "type": "Organization",
+   "chunk": "11324#0"
+  },
+  {
+   "name": "hospital for the criminally insane",
+   "type": "Organization",
+   "chunk": "11324#0"
+  },
+  {
+   "name": "lonely Hawaiian girl",
+   "type": "Character",
+   "chunk": "552524#0"
+  },
+  {
+   "name": "fugitive alien",
+   "type": "Character",
+   "chunk": "552524#0"
+  },
+  {
+   "name": "family",
+   "type": "Organization",
+   "chunk": "552524#0"
+  },
+  {
+   "name": "twin brothers",
+   "type": "Character",
+   "chunk": "1124620#0"
+  },
+  {
+   "name": "wind-up monkey",
+   "type": "Character",
+   "chunk": "1124620#0"
+  },
+  {
+   "name": "family",
+   "type": "Organization",
+   "chunk": "1124620#0"
+  },
+  {
+   "name": "Four kids",
+   "type": "Character",
+   "chunk": "411#0"
+  },
+  {
+   "name": "mystical lion",
+   "type": "Character",
+   "chunk": "411#0"
+  },
+  {
+   "name": "Crood family",
+   "type": "Organization",
+   "chunk": "529203#0"
+  },
+  {
+   "name": "Bettermans",
+   "type": "Organization",
+   "chunk": "529203#0"
+  },
+  {
+   "name": "Croods",
+   "type": "Organization",
+   "chunk": "529203#1"
+  },
+  {
+   "name": "Bettermans",
+   "type": "Organization",
+   "chunk": "529203#1"
+  },
+  {
+   "name": "clans",
+   "type": "Organization",
+   "chunk": "529203#2"
+  },
+  {
+   "name": "Peter Parker",
+   "type": "Character",
+   "chunk": "315635#0"
+  },
+  {
+   "name": "Tony Stark",
+   "type": "Character",
+   "chunk": "315635#0"
+  },
+  {
+   "name": "Spider-Man",
+   "type": "Character",
+   "chunk": "315635#0"
+  },
+  {
+   "name": "Spider-Man",
+   "type": "Character",
+   "chunk": "315635#1"
+  },
+  {
+   "name": "Vulture",
+   "type": "Character",
+   "chunk": "315635#1"
+  },
+  {
+   "name": "Emma",
+   "type": "Character",
+   "chunk": "41630#0"
+  },
+  {
+   "name": "Adam",
+   "type": "Character",
+   "chunk": "41630#0"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Buzz",
+   "type": "MEMBER_OF",
+   "target": "the gang",
+   "chunk": "1084244#0"
+  },
+  {
+   "source": "Woody",
+   "type": "MEMBER_OF",
+   "target": "the gang",
+   "chunk": "1084244#0"
+  },
+  {
+   "source": "Jessie",
+   "type": "MEMBER_OF",
+   "target": "the gang",
+   "chunk": "1084244#0"
+  },
+  {
+   "source": "Judy Hopps",
+   "type": "ALLY_OF",
+   "target": "Nick Wilde",
+   "chunk": "1084242#1"
+  },
+  {
+   "source": "Nick Wilde",
+   "type": "ALLY_OF",
+   "target": "Judy Hopps",
+   "chunk": "1084242#1"
+  },
+  {
+   "source": "Varang",
+   "type": "MEMBER_OF",
+   "target": "Ash People",
+   "chunk": "83533#1"
+  },
+  {
+   "source": "Jake Sully",
+   "type": "ENEMY_OF",
+   "target": "Varang",
+   "chunk": "83533#1"
+  },
+  {
+   "source": "Will Radford",
+   "type": "MEMBER_OF",
+   "target": "Homeland Security",
+   "chunk": "755898#0"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "MEMBER_OF",
+   "target": "Hogwarts School of Witchcraft and Wizardry",
+   "chunk": "671#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Sadness",
+   "type": "ALLY_OF",
+   "target": "Joy",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Anger",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Anger",
+   "type": "ALLY_OF",
+   "target": "Joy",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Fear",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Joy",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Disgust",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "ALLY_OF",
+   "target": "Joy",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Sadness",
+   "type": "ALLY_OF",
+   "target": "Anger",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Anger",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Sadness",
+   "type": "ALLY_OF",
+   "target": "Fear",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Sadness",
+   "type": "ALLY_OF",
+   "target": "Disgust",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Anger",
+   "type": "ALLY_OF",
+   "target": "Fear",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Anger",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Anger",
+   "type": "ALLY_OF",
+   "target": "Disgust",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "ALLY_OF",
+   "target": "Anger",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Disgust",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "ALLY_OF",
+   "target": "Fear",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Joy",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Sadness",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Anger",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Fear",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "1022789#0"
+  },
+  {
+   "source": "Azog",
+   "type": "MEMBER_OF",
+   "target": "Army of Orcs",
+   "chunk": "122917#0"
+  },
+  {
+   "source": "Azog the Defiler",
+   "type": "MEMBER_OF",
+   "target": "Army of Orcs",
+   "chunk": "122917#1"
+  },
+  {
+   "source": "Batman",
+   "type": "ENEMY_OF",
+   "target": "Riddler",
+   "chunk": "414906#0"
+  },
+  {
+   "source": "Professor Se-jeong",
+   "type": "MEMBER_OF",
+   "target": "Small group of survivors",
+   "chunk": "1375646#0"
+  },
+  {
+   "source": "Se-jeong",
+   "type": "MEMBER_OF",
+   "target": "Small group of survivors",
+   "chunk": "1375646#1"
+  },
+  {
+   "source": "Grogu",
+   "type": "ALLY_OF",
+   "target": "Din Djarin",
+   "chunk": "1228710#1"
+  },
+  {
+   "source": "Din Djarin",
+   "type": "ALLY_OF",
+   "target": "Grogu",
+   "chunk": "1228710#1"
+  },
+  {
+   "source": "Peter Parker",
+   "type": "ALLY_OF",
+   "target": "Doctor Strange",
+   "chunk": "634649#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Riley",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Riley",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Anger",
+   "type": "ALLY_OF",
+   "target": "Riley",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "ALLY_OF",
+   "target": "Riley",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Sadness",
+   "type": "ALLY_OF",
+   "target": "Riley",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Joy",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Fear",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Anger",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Sadness",
+   "type": "MEMBER_OF",
+   "target": "Emotions",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Fear",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Anger",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Disgust",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Joy",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Anger",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Disgust",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Fear",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Anger",
+   "type": "ALLY_OF",
+   "target": "Disgust",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Anger",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Disgust",
+   "type": "ALLY_OF",
+   "target": "Sadness",
+   "chunk": "150540#0"
+  },
+  {
+   "source": "Miguel",
+   "type": "ALLY_OF",
+   "target": "Hector",
+   "chunk": "354912#1"
+  },
+  {
+   "source": "Hector",
+   "type": "ALLY_OF",
+   "target": "Miguel",
+   "chunk": "354912#1"
+  },
+  {
+   "source": "Frodo",
+   "type": "ALLY_OF",
+   "target": "Sam",
+   "chunk": "122#1"
+  },
+  {
+   "source": "Frodo",
+   "type": "ALLY_OF",
+   "target": "Sam",
+   "chunk": "122#2"
+  },
+  {
+   "source": "Mario",
+   "type": "ALLY_OF",
+   "target": "Luigi",
+   "chunk": "502356#0"
+  },
+  {
+   "source": "Luigi",
+   "type": "ALLY_OF",
+   "target": "Mario",
+   "chunk": "502356#0"
+  },
+  {
+   "source": "Mario",
+   "type": "ALLY_OF",
+   "target": "Luigi",
+   "chunk": "502356#1"
+  },
+  {
+   "source": "Paul Atreides",
+   "type": "ALLY_OF",
+   "target": "Chani",
+   "chunk": "693134#0"
+  },
+  {
+   "source": "Paul Atreides",
+   "type": "MEMBER_OF",
+   "target": "Fremen",
+   "chunk": "693134#0"
+  },
+  {
+   "source": "Pete \"Maverick\" Mitchell",
+   "type": "MEMBER_OF",
+   "target": "Navy",
+   "chunk": "361743#0"
+  },
+  {
+   "source": "K",
+   "type": "MEMBER_OF",
+   "target": "LAPD",
+   "chunk": "335984#0"
+  },
+  {
+   "source": "Rick Deckard",
+   "type": "MEMBER_OF",
+   "target": "LAPD",
+   "chunk": "335984#1"
+  },
+  {
+   "source": "Glinda",
+   "type": "ALLY_OF",
+   "target": "Elphaba",
+   "chunk": "967941#0"
+  },
+  {
+   "source": "Elphaba",
+   "type": "ALLY_OF",
+   "target": "Glinda",
+   "chunk": "967941#0"
+  },
+  {
+   "source": "Alan Turing",
+   "type": "MEMBER_OF",
+   "target": "Government Code and Cypher School",
+   "chunk": "205596#0"
+  },
+  {
+   "source": "Wade Wilson",
+   "type": "ALLY_OF",
+   "target": "Wolverine",
+   "chunk": "533535#0"
+  },
+  {
+   "source": "Nick Fury",
+   "type": "MEMBER_OF",
+   "target": "S.H.I.E.L.D.",
+   "chunk": "24428#0"
+  },
+  {
+   "source": "the rebellion",
+   "type": "ENEMY_OF",
+   "target": "the Capitol",
+   "chunk": "131631#0"
+  },
+  {
+   "source": "Katniss",
+   "type": "MEMBER_OF",
+   "target": "District 13",
+   "chunk": "131631#0"
+  },
+  {
+   "source": "the devious son",
+   "type": "ENEMY_OF",
+   "target": "Maximus",
+   "chunk": "98#0"
+  },
+  {
+   "source": "Ed Warren",
+   "type": "ALLY_OF",
+   "target": "Lorraine Warren",
+   "chunk": "138843#0"
+  },
+  {
+   "source": "Lorraine Warren",
+   "type": "ALLY_OF",
+   "target": "Ed Warren",
+   "chunk": "138843#0"
+  },
+  {
+   "source": "Ed Warren",
+   "type": "MEMBER_OF",
+   "target": "The Warrens",
+   "chunk": "138843#0"
+  },
+  {
+   "source": "Lorraine Warren",
+   "type": "MEMBER_OF",
+   "target": "The Warrens",
+   "chunk": "138843#0"
+  },
+  {
+   "source": "Optimus Prime",
+   "type": "ENEMY_OF",
+   "target": "Megatron",
+   "chunk": "698687#0"
+  },
+  {
+   "source": "Megatron",
+   "type": "ENEMY_OF",
+   "target": "Optimus Prime",
+   "chunk": "698687#0"
+  },
+  {
+   "source": "Optimus Prime",
+   "type": "ALLY_OF",
+   "target": "Megatron",
+   "chunk": "698687#0"
+  },
+  {
+   "source": "Megatron",
+   "type": "ALLY_OF",
+   "target": "Optimus Prime",
+   "chunk": "698687#0"
+  },
+  {
+   "source": "Batman",
+   "type": "ALLY_OF",
+   "target": "Lt. Jim Gordon",
+   "chunk": "155#0"
+  },
+  {
+   "source": "Batman",
+   "type": "ALLY_OF",
+   "target": "Harvey Dent",
+   "chunk": "155#0"
+  },
+  {
+   "source": "Batman",
+   "type": "ENEMY_OF",
+   "target": "Joker",
+   "chunk": "155#1"
+  },
+  {
+   "source": "Lt. Jim Gordon",
+   "type": "ENEMY_OF",
+   "target": "Joker",
+   "chunk": "155#1"
+  },
+  {
+   "source": "Harvey Dent",
+   "type": "ENEMY_OF",
+   "target": "Joker",
+   "chunk": "155#1"
+  },
+  {
+   "source": "young woman from the Midwest",
+   "type": "MEMBER_OF",
+   "target": "major fashion magazine",
+   "chunk": "350#0"
+  },
+  {
+   "source": "Mario",
+   "type": "ENEMY_OF",
+   "target": "Bowser",
+   "chunk": "1226863#0"
+  },
+  {
+   "source": "Luigi",
+   "type": "ENEMY_OF",
+   "target": "Bowser",
+   "chunk": "1226863#0"
+  },
+  {
+   "source": "Bowser Jr.",
+   "type": "ALLY_OF",
+   "target": "Bowser",
+   "chunk": "1226863#0"
+  },
+  {
+   "source": "Mario",
+   "type": "ENEMY_OF",
+   "target": "Bowser Jr.",
+   "chunk": "1226863#0"
+  },
+  {
+   "source": "Luigi",
+   "type": "ENEMY_OF",
+   "target": "Bowser Jr.",
+   "chunk": "1226863#0"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "MEMBER_OF",
+   "target": "Hogwarts",
+   "chunk": "672#0"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "ALLY_OF",
+   "target": "Ron",
+   "chunk": "672#1"
+  },
+  {
+   "source": "Ron",
+   "type": "ALLY_OF",
+   "target": "Harry Potter",
+   "chunk": "672#1"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "ALLY_OF",
+   "target": "Hermione",
+   "chunk": "672#1"
+  },
+  {
+   "source": "Hermione",
+   "type": "ALLY_OF",
+   "target": "Harry Potter",
+   "chunk": "672#1"
+  },
+  {
+   "source": "Ron",
+   "type": "ALLY_OF",
+   "target": "Hermione",
+   "chunk": "672#1"
+  },
+  {
+   "source": "Hermione",
+   "type": "ALLY_OF",
+   "target": "Ron",
+   "chunk": "672#1"
+  },
+  {
+   "source": "Stark",
+   "type": "ALLY_OF",
+   "target": "Pepper Potts",
+   "chunk": "10138#1"
+  },
+  {
+   "source": "Stark",
+   "type": "ALLY_OF",
+   "target": "James 'Rhodey' Rhodes",
+   "chunk": "10138#1"
+  },
+  {
+   "source": "Jake",
+   "type": "ALLY_OF",
+   "target": "Neytiri",
+   "chunk": "76600#0"
+  },
+  {
+   "source": "Neytiri",
+   "type": "ALLY_OF",
+   "target": "Jake",
+   "chunk": "76600#0"
+  },
+  {
+   "source": "Jake",
+   "type": "MEMBER_OF",
+   "target": "Sully family",
+   "chunk": "76600#0"
+  },
+  {
+   "source": "Neytiri",
+   "type": "MEMBER_OF",
+   "target": "Sully family",
+   "chunk": "76600#0"
+  },
+  {
+   "source": "Sophie",
+   "type": "ALLY_OF",
+   "target": "Howl",
+   "chunk": "4935#0"
+  },
+  {
+   "source": "Tanjiro",
+   "type": "MEMBER_OF",
+   "target": "Demon Slayer Corps",
+   "chunk": "1311031#0"
+  },
+  {
+   "source": "Nezuko",
+   "type": "MEMBER_OF",
+   "target": "Demon Slayer Corps",
+   "chunk": "1311031#0"
+  },
+  {
+   "source": "Tanjiro",
+   "type": "ENEMY_OF",
+   "target": "Muzan Kibutsuji",
+   "chunk": "1311031#0"
+  },
+  {
+   "source": "Nezuko",
+   "type": "ENEMY_OF",
+   "target": "Muzan Kibutsuji",
+   "chunk": "1311031#0"
+  },
+  {
+   "source": "Silver Surfer",
+   "type": "ALLY_OF",
+   "target": "Galactus",
+   "chunk": "617126#1"
+  },
+  {
+   "source": "Adam",
+   "type": "ALLY_OF",
+   "target": "Teela",
+   "chunk": "454639#1"
+  },
+  {
+   "source": "Adam",
+   "type": "ALLY_OF",
+   "target": "Duncan/Man-At-Arms",
+   "chunk": "454639#1"
+  },
+  {
+   "source": "Will Turner",
+   "type": "ALLY_OF",
+   "target": "Elizabeth Swann",
+   "chunk": "285#0"
+  },
+  {
+   "source": "Will Turner",
+   "type": "ALLY_OF",
+   "target": "Captain Barbossa",
+   "chunk": "285#0"
+  },
+  {
+   "source": "Elizabeth Swann",
+   "type": "ALLY_OF",
+   "target": "Captain Barbossa",
+   "chunk": "285#0"
+  },
+  {
+   "source": "Will Turner",
+   "type": "ALLY_OF",
+   "target": "Captain Jack Sparrow",
+   "chunk": "285#0"
+  },
+  {
+   "source": "Elizabeth Swann",
+   "type": "ALLY_OF",
+   "target": "Captain Jack Sparrow",
+   "chunk": "285#0"
+  },
+  {
+   "source": "Captain Barbossa",
+   "type": "ALLY_OF",
+   "target": "Captain Jack Sparrow",
+   "chunk": "285#0"
+  },
+  {
+   "source": "Zora Bennett",
+   "type": "MEMBER_OF",
+   "target": "skilled team",
+   "chunk": "1234821#0"
+  },
+  {
+   "source": "Becky",
+   "type": "ALLY_OF",
+   "target": "Hunter",
+   "chunk": "985939#0"
+  },
+  {
+   "source": "Hunter",
+   "type": "ALLY_OF",
+   "target": "Becky",
+   "chunk": "985939#0"
+  },
+  {
+   "source": "Becky",
+   "type": "ALLY_OF",
+   "target": "Hunter",
+   "chunk": "985939#1"
+  },
+  {
+   "source": "Hunter",
+   "type": "ALLY_OF",
+   "target": "Becky",
+   "chunk": "985939#1"
+  },
+  {
+   "source": "Gru",
+   "type": "MEMBER_OF",
+   "target": "Anti-Villain League",
+   "chunk": "93456#0"
+  },
+  {
+   "source": "Sirius Black",
+   "type": "ENEMY_OF",
+   "target": "Harry Potter",
+   "chunk": "673#0"
+  },
+  {
+   "source": "Miles",
+   "type": "ENEMY_OF",
+   "target": "Other Spiders",
+   "chunk": "569094#1"
+  },
+  {
+   "source": "Manny",
+   "type": "ENEMY_OF",
+   "target": "Pirates",
+   "chunk": "57800#0"
+  },
+  {
+   "source": "Diego",
+   "type": "ENEMY_OF",
+   "target": "Pirates",
+   "chunk": "57800#0"
+  },
+  {
+   "source": "Sid",
+   "type": "ENEMY_OF",
+   "target": "Pirates",
+   "chunk": "57800#0"
+  },
+  {
+   "source": "Michael Jackson",
+   "type": "MEMBER_OF",
+   "target": "Jackson Five",
+   "chunk": "936075#0"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "ALLY_OF",
+   "target": "Ron",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "ALLY_OF",
+   "target": "Hermione",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Ron",
+   "type": "ALLY_OF",
+   "target": "Harry Potter",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Ron",
+   "type": "ALLY_OF",
+   "target": "Hermione",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Hermione",
+   "type": "ALLY_OF",
+   "target": "Harry Potter",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Hermione",
+   "type": "ALLY_OF",
+   "target": "Ron",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "ENEMY_OF",
+   "target": "Voldemort",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Ron",
+   "type": "ENEMY_OF",
+   "target": "Voldemort",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Hermione",
+   "type": "ENEMY_OF",
+   "target": "Voldemort",
+   "chunk": "12445#0"
+  },
+  {
+   "source": "Harry Potter",
+   "type": "ENEMY_OF",
+   "target": "Voldemort",
+   "chunk": "12445#1"
+  },
+  {
+   "source": "combat engineer",
+   "type": "MEMBER_OF",
+   "target": "Army Rangers",
+   "chunk": "1265609#0"
+  },
+  {
+   "source": "combat engineer",
+   "type": "ENEMY_OF",
+   "target": "giant otherworldly killing machine",
+   "chunk": "1265609#0"
+  },
+  {
+   "source": "Ben Richards",
+   "type": "ENEMY_OF",
+   "target": "the Hunters",
+   "chunk": "798645#1"
+  },
+  {
+   "source": "Young Predator",
+   "type": "ALLY_OF",
+   "target": "Damaged Android",
+   "chunk": "1242898#0"
+  },
+  {
+   "source": "Harley Quinn",
+   "type": "MEMBER_OF",
+   "target": "Task Force X",
+   "chunk": "436969#0"
+  },
+  {
+   "source": "Bloodsport",
+   "type": "MEMBER_OF",
+   "target": "Task Force X",
+   "chunk": "436969#0"
+  },
+  {
+   "source": "Peacemaker",
+   "type": "MEMBER_OF",
+   "target": "Task Force X",
+   "chunk": "436969#0"
+  },
+  {
+   "source": "Officer Judy Hopps",
+   "type": "MEMBER_OF",
+   "target": "Zootopia's police force",
+   "chunk": "269149#0"
+  },
+  {
+   "source": "Officer Judy Hopps",
+   "type": "ALLY_OF",
+   "target": "Nick Wilde",
+   "chunk": "269149#0"
+  },
+  {
+   "source": "Nick Wilde",
+   "type": "ALLY_OF",
+   "target": "Officer Judy Hopps",
+   "chunk": "269149#0"
+  },
+  {
+   "source": "Shrek",
+   "type": "ALLY_OF",
+   "target": "Donkey",
+   "chunk": "810#1"
+  },
+  {
+   "source": "Donkey",
+   "type": "ALLY_OF",
+   "target": "Shrek",
+   "chunk": "810#1"
+  },
+  {
+   "source": "Johnny Cage",
+   "type": "ENEMY_OF",
+   "target": "Shao Kahn",
+   "chunk": "931285#0"
+  },
+  {
+   "source": "Johnny Cage",
+   "type": "ALLY_OF",
+   "target": "fan favorite champions",
+   "chunk": "931285#0"
+  },
+  {
+   "source": "fan favorite champions",
+   "type": "ENEMY_OF",
+   "target": "Shao Kahn",
+   "chunk": "931285#0"
+  },
+  {
+   "source": "Jonny",
+   "type": "ALLY_OF",
+   "target": "James",
+   "chunk": "1168190#0"
+  },
+  {
+   "source": "Jonny",
+   "type": "MEMBER_OF",
+   "target": "their family",
+   "chunk": "1168190#0"
+  },
+  {
+   "source": "James",
+   "type": "MEMBER_OF",
+   "target": "their family",
+   "chunk": "1168190#0"
+  },
+  {
+   "source": "Peter Parker",
+   "type": "MEMBER_OF",
+   "target": "Oscorp",
+   "chunk": "557#0"
+  },
+  {
+   "source": "Superman",
+   "type": "MEMBER_OF",
+   "target": "Kryptonians",
+   "chunk": "1061474#0"
+  },
+  {
+   "source": "T'Challa",
+   "type": "ENEMY_OF",
+   "target": "factions within his own country",
+   "chunk": "284054#0"
+  },
+  {
+   "source": "T'Challa",
+   "type": "ALLY_OF",
+   "target": "Nakia",
+   "chunk": "284054#1"
+  },
+  {
+   "source": "T'Challa",
+   "type": "ALLY_OF",
+   "target": "queen-mother",
+   "chunk": "284054#1"
+  },
+  {
+   "source": "T'Challa",
+   "type": "ALLY_OF",
+   "target": "princess-kid sister",
+   "chunk": "284054#1"
+  },
+  {
+   "source": "T'Challa",
+   "type": "ALLY_OF",
+   "target": "Dora Milaje",
+   "chunk": "284054#1"
+  },
+  {
+   "source": "T'Challa",
+   "type": "ALLY_OF",
+   "target": "American secret agent",
+   "chunk": "284054#1"
+  },
+  {
+   "source": "members of the Dora Milaje",
+   "type": "MEMBER_OF",
+   "target": "Dora Milaje",
+   "chunk": "284054#1"
+  },
+  {
+   "source": "alien symbiote",
+   "type": "ENEMY_OF",
+   "target": "Carnage",
+   "chunk": "580489#0"
+  },
+  {
+   "source": "Carnage",
+   "type": "ENEMY_OF",
+   "target": "alien symbiote",
+   "chunk": "580489#0"
+  },
+  {
+   "source": "Andy Sachs",
+   "type": "MEMBER_OF",
+   "target": "Runway",
+   "chunk": "1314481#0"
+  },
+  {
+   "source": "Miranda Priestly",
+   "type": "MEMBER_OF",
+   "target": "Runway",
+   "chunk": "1314481#0"
+  },
+  {
+   "source": "Emily Charlton",
+   "type": "MEMBER_OF",
+   "target": "luxury brand",
+   "chunk": "1314481#0"
+  },
+  {
+   "source": "Baymax",
+   "type": "ALLY_OF",
+   "target": "Hiro Hamada",
+   "chunk": "177572#0"
+  },
+  {
+   "source": "Hiro Hamada",
+   "type": "ALLY_OF",
+   "target": "Baymax",
+   "chunk": "177572#0"
+  },
+  {
+   "source": "Hiccup",
+   "type": "ALLY_OF",
+   "target": "Toothless",
+   "chunk": "82702#0"
+  },
+  {
+   "source": "Toothless",
+   "type": "ALLY_OF",
+   "target": "Hiccup",
+   "chunk": "82702#0"
+  },
+  {
+   "source": "Hiccup",
+   "type": "ALLY_OF",
+   "target": "Toothless",
+   "chunk": "82702#2"
+  },
+  {
+   "source": "Toothless",
+   "type": "ALLY_OF",
+   "target": "Hiccup",
+   "chunk": "82702#2"
+  },
+  {
+   "source": "Captain Jack Sparrow",
+   "type": "ENEMY_OF",
+   "target": "Davy Jones",
+   "chunk": "58#0"
+  },
+  {
+   "source": "Will Turner",
+   "type": "ALLY_OF",
+   "target": "Captain Jack Sparrow",
+   "chunk": "58#1"
+  },
+  {
+   "source": "Elizabeth Swann",
+   "type": "ALLY_OF",
+   "target": "Captain Jack Sparrow",
+   "chunk": "58#1"
+  },
+  {
+   "source": "Will Turner",
+   "type": "ALLY_OF",
+   "target": "Captain Jack Sparrow",
+   "chunk": "58#2"
+  },
+  {
+   "source": "Elizabeth Swann",
+   "type": "ALLY_OF",
+   "target": "Captain Jack Sparrow",
+   "chunk": "58#2"
+  },
+  {
+   "source": "Dom Toretto",
+   "type": "MEMBER_OF",
+   "target": "Toretto family",
+   "chunk": "385687#0"
+  },
+  {
+   "source": "Marcus Copeland",
+   "type": "ALLY_OF",
+   "target": "Kevin Copeland",
+   "chunk": "12153#0"
+  },
+  {
+   "source": "Marcus Copeland",
+   "type": "MEMBER_OF",
+   "target": "FBI",
+   "chunk": "12153#0"
+  },
+  {
+   "source": "Kevin Copeland",
+   "type": "MEMBER_OF",
+   "target": "FBI",
+   "chunk": "12153#0"
+  },
+  {
+   "source": "Marcus Copeland",
+   "type": "ALLY_OF",
+   "target": "Kevin Copeland",
+   "chunk": "12153#1"
+  },
+  {
+   "source": "a small woodland creature",
+   "type": "ENEMY_OF",
+   "target": "a majestic bird",
+   "chunk": "1007757#0"
+  },
+  {
+   "source": "a small woodland creature",
+   "type": "ALLY_OF",
+   "target": "a majestic bird",
+   "chunk": "1007757#0"
+  },
+  {
+   "source": "Tony Stark",
+   "type": "ENEMY_OF",
+   "target": "the Mandarin",
+   "chunk": "68721#0"
+  },
+  {
+   "source": "the Mandarin",
+   "type": "ENEMY_OF",
+   "target": "Tony Stark",
+   "chunk": "68721#0"
+  },
+  {
+   "source": "Arlo",
+   "type": "MEMBER_OF",
+   "target": "Apatosaurus",
+   "chunk": "105864#0"
+  },
+  {
+   "source": "Furiosa",
+   "type": "MEMBER_OF",
+   "target": "Green Place of Many Mothers",
+   "chunk": "786892#0"
+  },
+  {
+   "source": "Dementus",
+   "type": "MEMBER_OF",
+   "target": "biker horde",
+   "chunk": "786892#0"
+  },
+  {
+   "source": "Dementus",
+   "type": "ENEMY_OF",
+   "target": "Immortan Joe",
+   "chunk": "786892#1"
+  },
+  {
+   "source": "Immortan Joe",
+   "type": "ENEMY_OF",
+   "target": "Dementus",
+   "chunk": "786892#1"
+  },
+  {
+   "source": "Lt. Aldo Raine",
+   "type": "MEMBER_OF",
+   "target": "The Basterds",
+   "chunk": "16869#0"
+  },
+  {
+   "source": "The Basterds",
+   "type": "ENEMY_OF",
+   "target": "Third Reich",
+   "chunk": "16869#0"
+  },
+  {
+   "source": "Sulley",
+   "type": "MEMBER_OF",
+   "target": "Monsters, Inc.",
+   "chunk": "585#0"
+  },
+  {
+   "source": "Mike Wazowski",
+   "type": "MEMBER_OF",
+   "target": "Monsters, Inc.",
+   "chunk": "585#0"
+  },
+  {
+   "source": "Sulley",
+   "type": "ALLY_OF",
+   "target": "Mike Wazowski",
+   "chunk": "585#0"
+  },
+  {
+   "source": "Mike Wazowski",
+   "type": "ALLY_OF",
+   "target": "Sulley",
+   "chunk": "585#0"
+  },
+  {
+   "source": "Sulley",
+   "type": "ALLY_OF",
+   "target": "Mike Wazowski",
+   "chunk": "585#1"
+  },
+  {
+   "source": "Mike Wazowski",
+   "type": "ALLY_OF",
+   "target": "Sulley",
+   "chunk": "585#1"
+  },
+  {
+   "source": "Eddie",
+   "type": "ALLY_OF",
+   "target": "Venom",
+   "chunk": "912649#0"
+  },
+  {
+   "source": "Venom",
+   "type": "ALLY_OF",
+   "target": "Eddie",
+   "chunk": "912649#0"
+  },
+  {
+   "source": "Katherine G. Johnson",
+   "type": "MEMBER_OF",
+   "target": "NASA",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Dorothy Vaughan",
+   "type": "MEMBER_OF",
+   "target": "NASA",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Mary Jackson",
+   "type": "MEMBER_OF",
+   "target": "NASA",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Katherine G. Johnson",
+   "type": "ALLY_OF",
+   "target": "Dorothy Vaughan",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Dorothy Vaughan",
+   "type": "ALLY_OF",
+   "target": "Katherine G. Johnson",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Katherine G. Johnson",
+   "type": "ALLY_OF",
+   "target": "Mary Jackson",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Mary Jackson",
+   "type": "ALLY_OF",
+   "target": "Katherine G. Johnson",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Dorothy Vaughan",
+   "type": "ALLY_OF",
+   "target": "Mary Jackson",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Mary Jackson",
+   "type": "ALLY_OF",
+   "target": "Dorothy Vaughan",
+   "chunk": "381284#0"
+  },
+  {
+   "source": "Moana",
+   "type": "ALLY_OF",
+   "target": "Maui",
+   "chunk": "1241982#0"
+  },
+  {
+   "source": "Moana",
+   "type": "MEMBER_OF",
+   "target": "new crew",
+   "chunk": "1241982#0"
+  },
+  {
+   "source": "Desmond T. Doss",
+   "type": "MEMBER_OF",
+   "target": "American Army",
+   "chunk": "324786#0"
+  },
+  {
+   "source": "Sonic",
+   "type": "ENEMY_OF",
+   "target": "Shadow",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Knuckles",
+   "type": "ENEMY_OF",
+   "target": "Shadow",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Tails",
+   "type": "ENEMY_OF",
+   "target": "Shadow",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Sonic",
+   "type": "ALLY_OF",
+   "target": "Knuckles",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Sonic",
+   "type": "ALLY_OF",
+   "target": "Tails",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Knuckles",
+   "type": "ALLY_OF",
+   "target": "Sonic",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Knuckles",
+   "type": "ALLY_OF",
+   "target": "Tails",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Tails",
+   "type": "ALLY_OF",
+   "target": "Sonic",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Tails",
+   "type": "ALLY_OF",
+   "target": "Knuckles",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Sonic",
+   "type": "MEMBER_OF",
+   "target": "Team Sonic",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Knuckles",
+   "type": "MEMBER_OF",
+   "target": "Team Sonic",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Tails",
+   "type": "MEMBER_OF",
+   "target": "Team Sonic",
+   "chunk": "939243#0"
+  },
+  {
+   "source": "Sonic",
+   "type": "ENEMY_OF",
+   "target": "Shadow",
+   "chunk": "939243#1"
+  },
+  {
+   "source": "young Shaolin follower",
+   "type": "ALLY_OF",
+   "target": "discouraged brothers",
+   "chunk": "11770#0"
+  },
+  {
+   "source": "young Shaolin follower",
+   "type": "MEMBER_OF",
+   "target": "soccer team",
+   "chunk": "11770#0"
+  },
+  {
+   "source": "discouraged brothers",
+   "type": "MEMBER_OF",
+   "target": "soccer team",
+   "chunk": "11770#0"
+  },
+  {
+   "source": "young Shaolin follower",
+   "type": "MEMBER_OF",
+   "target": "Shaolin",
+   "chunk": "11770#0"
+  },
+  {
+   "source": "discouraged brothers",
+   "type": "MEMBER_OF",
+   "target": "Shaolin",
+   "chunk": "11770#0"
+  },
+  {
+   "source": "two estranged sisters",
+   "type": "ENEMY_OF",
+   "target": "flesh-possessing demons",
+   "chunk": "713704#0"
+  },
+  {
+   "source": "two estranged sisters",
+   "type": "MEMBER_OF",
+   "target": "family",
+   "chunk": "713704#0"
+  },
+  {
+   "source": "man",
+   "type": "ALLY_OF",
+   "target": "young girl",
+   "chunk": "1290821#0"
+  },
+  {
+   "source": "man",
+   "type": "ENEMY_OF",
+   "target": "enemies tied to his past",
+   "chunk": "1290821#0"
+  },
+  {
+   "source": "Eve Macarro",
+   "type": "MEMBER_OF",
+   "target": "Ruska Roma",
+   "chunk": "541671#0"
+  },
+  {
+   "source": "Teddy Daniels",
+   "type": "MEMBER_OF",
+   "target": "U.S. Marshal",
+   "chunk": "11324#0"
+  },
+  {
+   "source": "fugitive alien",
+   "type": "ALLY_OF",
+   "target": "lonely Hawaiian girl",
+   "chunk": "552524#0"
+  },
+  {
+   "source": "lonely Hawaiian girl",
+   "type": "MEMBER_OF",
+   "target": "family",
+   "chunk": "552524#0"
+  },
+  {
+   "source": "twin brothers",
+   "type": "MEMBER_OF",
+   "target": "family",
+   "chunk": "1124620#0"
+  },
+  {
+   "source": "Peter Parker",
+   "type": "ALLY_OF",
+   "target": "Tony Stark",
+   "chunk": "315635#0"
+  },
+  {
+   "source": "Vulture",
+   "type": "ENEMY_OF",
+   "target": "Spider-Man",
+   "chunk": "315635#1"
+  },
+  {
+   "source": "Emma",
+   "type": "ALLY_OF",
+   "target": "Adam",
+   "chunk": "41630#0"
+  }
+ ],
+ "calls": [
+  {
+   "chunks": 5,
+   "seconds": 40.0,
+   "prompt": 736,
+   "thinking": 2350,
+   "answer": 349
+  },
+  {
+   "chunks": 5,
+   "seconds": 32.3,
+   "prompt": 769,
+   "thinking": 1538,
+   "answer": 153
+  },
+  {
+   "chunks": 5,
+   "seconds": 52.5,
+   "prompt": 747,
+   "thinking": 2432,
+   "answer": 320
+  },
+  {
+   "chunks": 5,
+   "seconds": 97.7,
+   "prompt": 748,
+   "thinking": 4309,
+   "answer": 370
+  },
+  {
+   "chunks": 5,
+   "seconds": 39.9,
+   "prompt": 713,
+   "thinking": 2611,
+   "answer": 113
+  },
+  {
+   "chunks": 5,
+   "seconds": 62.9,
+   "prompt": 733,
+   "thinking": 2743,
+   "answer": 1505
+  },
+  {
+   "chunks": 5,
+   "seconds": 55.6,
+   "prompt": 745,
+   "thinking": 3291,
+   "answer": 843
+  },
+  {
+   "chunks": 5,
+   "seconds": 65.7,
+   "prompt": 713,
+   "thinking": 2438,
+   "answer": 380
+  },
+  {
+   "chunks": 5,
+   "seconds": 30.5,
+   "prompt": 670,
+   "thinking": 1509,
+   "answer": 104
+  },
+  {
+   "chunks": 5,
+   "seconds": 79.9,
+   "prompt": 727,
+   "thinking": 3685,
+   "answer": 1199
+  },
+  {
+   "chunks": 5,
+   "seconds": 39.4,
+   "prompt": 727,
+   "thinking": 2307,
+   "answer": 514
+  },
+  {
+   "chunks": 5,
+   "seconds": 34.0,
+   "prompt": 683,
+   "thinking": 2140,
+   "answer": 318
+  },
+  {
+   "chunks": 5,
+   "seconds": 56.0,
+   "prompt": 716,
+   "thinking": 1769,
+   "answer": 355
+  },
+  {
+   "chunks": 5,
+   "seconds": 61.4,
+   "prompt": 715,
+   "thinking": 1960,
+   "answer": 366
+  },
+  {
+   "chunks": 5,
+   "seconds": 45.3,
+   "prompt": 763,
+   "thinking": 2421,
+   "answer": 409
+  },
+  {
+   "chunks": 5,
+   "seconds": 16.7,
+   "prompt": 680,
+   "thinking": 1156,
+   "answer": 135
+  },
+  {
+   "chunks": 5,
+   "seconds": 22.7,
+   "prompt": 735,
+   "thinking": 1348,
+   "answer": 228
+  },
+  {
+   "chunks": 5,
+   "seconds": 37.8,
+   "prompt": 709,
+   "thinking": 2395,
+   "answer": 201
+  },
+  {
+   "chunks": 5,
+   "seconds": 40.2,
+   "prompt": 715,
+   "thinking": 1890,
+   "answer": 206
+  },
+  {
+   "chunks": 5,
+   "seconds": 46.3,
+   "prompt": 706,
+   "thinking": 1885,
+   "answer": 494
+  },
+  {
+   "chunks": 5,
+   "seconds": 58.4,
+   "prompt": 704,
+   "thinking": 2823,
+   "answer": 747
+  },
+  {
+   "chunks": 5,
+   "seconds": 56.7,
+   "prompt": 718,
+   "thinking": 2443,
+   "answer": 656
+  },
+  {
+   "chunks": 5,
+   "seconds": 52.2,
+   "prompt": 746,
+   "thinking": 1410,
+   "answer": 321
+  },
+  {
+   "chunks": 5,
+   "seconds": 59.5,
+   "prompt": 763,
+   "thinking": 2554,
+   "answer": 533
+  },
+  {
+   "chunks": 5,
+   "seconds": 34.2,
+   "prompt": 716,
+   "thinking": 1927,
+   "answer": 460
+  },
+  {
+   "chunks": 5,
+   "seconds": 118.3,
+   "prompt": 737,
+   "thinking": 3701,
+   "answer": 587
+  },
+  {
+   "chunks": 5,
+   "seconds": 57.5,
+   "prompt": 729,
+   "thinking": 2170,
+   "answer": 320
+  },
+  {
+   "chunks": 5,
+   "seconds": 41.5,
+   "prompt": 715,
+   "thinking": 2751,
+   "answer": 376
+  },
+  {
+   "chunks": 5,
+   "seconds": 44.6,
+   "prompt": 656,
+   "thinking": 2660,
+   "answer": 311
+  },
+  {
+   "chunks": 5,
+   "seconds": 80.6,
+   "prompt": 762,
+   "thinking": 3467,
+   "answer": 530
+  },
+  {
+   "chunks": 5,
+   "seconds": 65.2,
+   "prompt": 692,
+   "thinking": 1632,
+   "answer": 123
+  },
+  {
+   "chunks": 5,
+   "seconds": 32.5,
+   "prompt": 683,
+   "thinking": 700,
+   "answer": 189
+  },
+  {
+   "chunks": 5,
+   "seconds": 77.4,
+   "prompt": 703,
+   "thinking": 2423,
+   "answer": 786
+  },
+  {
+   "chunks": 5,
+   "seconds": 54.5,
+   "prompt": 692,
+   "thinking": 1915,
+   "answer": 317
+  },
+  {
+   "chunks": 5,
+   "seconds": 55.7,
+   "prompt": 750,
+   "thinking": 2144,
+   "answer": 728
+  },
+  {
+   "chunks": 5,
+   "seconds": 16.5,
+   "prompt": 699,
+   "thinking": 517,
+   "answer": 687
+  },
+  {
+   "chunks": 5,
+   "seconds": 38.8,
+   "prompt": 757,
+   "thinking": 552,
+   "answer": 1092
+  },
+  {
+   "chunks": 5,
+   "seconds": 60.5,
+   "prompt": 726,
+   "thinking": 2677,
+   "answer": 513
+  },
+  {
+   "chunks": 5,
+   "seconds": 52.4,
+   "prompt": 748,
+   "thinking": 2851,
+   "answer": 555
+  },
+  {
+   "chunks": 5,
+   "seconds": 38.6,
+   "prompt": 708,
+   "thinking": 1337,
+   "answer": 698
+  },
+  {
+   "chunks": 5,
+   "seconds": 76.0,
+   "prompt": 689,
+   "thinking": 3176,
+   "answer": 191
+  },
+  {
+   "chunks": 5,
+   "seconds": 61.0,
+   "prompt": 767,
+   "thinking": 2898,
+   "answer": 649
+  },
+  {
+   "chunks": 5,
+   "seconds": 66.4,
+   "prompt": 722,
+   "thinking": 3639,
+   "answer": 1001
+  },
+  {
+   "chunks": 5,
+   "seconds": 72.7,
+   "prompt": 733,
+   "thinking": 3331,
+   "answer": 339
+  },
+  {
+   "chunks": 5,
+   "seconds": 68.2,
+   "prompt": 729,
+   "thinking": 2062,
+   "answer": 758
+  },
+  {
+   "chunks": 5,
+   "seconds": 12.2,
+   "prompt": 667,
+   "thinking": 736,
+   "answer": 708
+  },
+  {
+   "chunks": 5,
+   "seconds": 35.2,
+   "prompt": 691,
+   "thinking": 1664,
+   "answer": 560
+  },
+  {
+   "chunks": 5,
+   "seconds": 35.2,
+   "prompt": 742,
+   "thinking": 2671,
+   "answer": 324
+  },
+  {
+   "chunks": 4,
+   "seconds": 34.4,
+   "prompt": 603,
+   "thinking": 1986,
+   "answer": 305
+  }
+ ],
+ "done": [
+  "969681#0",
+  "969681#1",
+  "1368337#0",
+  "1368337#1",
+  "1084244#0",
+  "1101383#0",
+  "460458#0",
+  "460458#1",
+  "1339713#0",
+  "299536#0",
+  "299536#1",
+  "299536#2",
+  "1275779#0",
+  "1084242#0",
+  "1084242#1",
+  "83533#0",
+  "83533#1",
+  "687163#0",
+  "687163#1",
+  "755898#0",
+  "755898#1",
+  "1315772#0",
+  "1315772#1",
+  "671#0",
+  "671#1",
+  "1184918#0",
+  "1022789#0",
+  "1022789#1",
+  "299534#0",
+  "299534#1",
+  "122917#0",
+  "122917#1",
+  "414906#0",
+  "1375646#0",
+  "1375646#1",
+  "1273221#0",
+  "1228710#0",
+  "1228710#1",
+  "980431#0",
+  "980431#1",
+  "1083381#0",
+  "634649#0",
+  "634649#1",
+  "911430#0",
+  "157336#0",
+  "3933#0",
+  "150540#0",
+  "150540#1",
+  "354912#0",
+  "354912#1",
+  "354912#2",
+  "122#0",
+  "122#1",
+  "122#2",
+  "502356#0",
+  "502356#1",
+  "872585#0",
+  "693134#0",
+  "693134#1",
+  "14836#0",
+  "361743#0",
+  "361743#1",
+  "335984#0",
+  "335984#1",
+  "129#0",
+  "866398#0",
+  "1081003#0",
+  "967941#0",
+  "205596#0",
+  "205596#1",
+  "533535#0",
+  "99861#0",
+  "99861#1",
+  "1010581#0",
+  "1010581#1",
+  "24428#0",
+  "24428#1",
+  "933260#0",
+  "27205#0",
+  "27205#1",
+  "549509#0",
+  "549509#1",
+  "131631#0",
+  "131631#1",
+  "76341#0",
+  "76341#1",
+  "447365#0",
+  "447365#1",
+  "20352#0",
+  "20352#1",
+  "1301421#0",
+  "1301421#1",
+  "98#0",
+  "98#1",
+  "1327819#0",
+  "1327819#1",
+  "138843#0",
+  "698687#0",
+  "438631#0",
+  "438631#1",
+  "438631#2",
+  "155#0",
+  "155#1",
+  "350#0",
+  "1226863#0",
+  "1226863#1",
+  "672#0",
+  "672#1",
+  "10138#0",
+  "10138#1",
+  "76600#0",
+  "76600#1",
+  "10192#0",
+  "10192#1",
+  "19995#0",
+  "950387#0",
+  "950387#1",
+  "4935#0",
+  "1311031#0",
+  "617126#0",
+  "617126#1",
+  "454639#0",
+  "454639#1",
+  "508947#0",
+  "156022#0",
+  "156022#1",
+  "156022#2",
+  "156022#3",
+  "285#0",
+  "285#1",
+  "285#2",
+  "1234821#0",
+  "1234821#1",
+  "1234821#2",
+  "985939#0",
+  "985939#1",
+  "674#0",
+  "558449#0",
+  "558449#1",
+  "558449#2",
+  "93456#0",
+  "1419406#0",
+  "673#0",
+  "1212763#0",
+  "1212763#1",
+  "569094#0",
+  "569094#1",
+  "1233413#0",
+  "8355#0",
+  "57800#0",
+  "803796#0",
+  "244786#0",
+  "198663#0",
+  "198663#1",
+  "453395#0",
+  "1368166#0",
+  "1368166#1",
+  "936075#0",
+  "936075#1",
+  "936075#2",
+  "204922#0",
+  "12445#0",
+  "12445#1",
+  "1265609#0",
+  "73723#0",
+  "73723#1",
+  "798645#0",
+  "798645#1",
+  "798645#2",
+  "1242898#0",
+  "436969#0",
+  "269149#0",
+  "810#0",
+  "810#1",
+  "7518#0",
+  "931285#0",
+  "1168190#0",
+  "557#0",
+  "1061474#0",
+  "1495#0",
+  "284054#0",
+  "284054#1",
+  "284054#2",
+  "580489#0",
+  "1314481#0",
+  "318846#0",
+  "177572#0",
+  "82702#0",
+  "82702#1",
+  "82702#2",
+  "58#0",
+  "58#1",
+  "58#2",
+  "385687#0",
+  "385687#1",
+  "12153#0",
+  "12153#1",
+  "1007757#0",
+  "1007757#1",
+  "68721#0",
+  "105864#0",
+  "566525#0",
+  "76757#0",
+  "637649#0",
+  "637649#1",
+  "786892#0",
+  "786892#1",
+  "466420#0",
+  "16869#0",
+  "16869#1",
+  "585#0",
+  "585#1",
+  "912649#0",
+  "381284#0",
+  "381284#1",
+  "1241982#0",
+  "120#0",
+  "120#1",
+  "324552#0",
+  "324552#1",
+  "324786#0",
+  "939243#0",
+  "939243#1",
+  "1100988#0",
+  "1100988#1",
+  "11770#0",
+  "713704#0",
+  "1726#0",
+  "1290821#0",
+  "1317288#0",
+  "417384#0",
+  "417384#1",
+  "541671#0",
+  "11324#0",
+  "552524#0",
+  "1124620#0",
+  "411#0",
+  "529203#0",
+  "529203#1",
+  "529203#2",
+  "2034#0",
+  "315635#0",
+  "315635#1",
+  "41630#0"
+ ],
+ "dropped_unknown_chunk": 0
+}

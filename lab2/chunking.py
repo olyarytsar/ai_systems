@@ -3,7 +3,7 @@ def clean_text(text: str) -> str:
         return ""
     return " ".join(text.split())
 
-def chunk_text(text: str, chunk_size: int = 30, overlap: int = 10) -> list[str]:
+def chunk_text(text: str, chunk_size: int = 40, overlap: int = 10) -> list[str]:
     if overlap >= chunk_size:
         raise ValueError(f"overlap ({overlap}) must be smaller than chunk_size ({chunk_size})")
 

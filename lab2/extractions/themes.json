@@ -1,0 +1,756 @@
+{
+ "created": "2026-11-08",
+ "fingerprint": "8c8a310be533b9c6",
+ "complete": true,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "themes": {
+  "969681": [
+   "friendship",
+   "self-discovery"
+  ],
+  "1084242": [
+   "friendship",
+   "justice",
+   "journey"
+  ],
+  "460458": [
+   "survival",
+   "power and corruption",
+   "justice"
+  ],
+  "299536": [
+   "war",
+   "power and corruption",
+   "justice"
+  ],
+  "1101383": [
+   "survival",
+   "family",
+   "journey"
+  ],
+  "1275779": [
+   "justice",
+   "journey",
+   "self-discovery"
+  ],
+  "1368337": [
+   "journey",
+   "survival",
+   "self-discovery"
+  ],
+  "1339713": [
+   "love",
+   "self-discovery",
+   "fear"
+  ],
+  "1084244": [
+   "friendship",
+   "fear"
+  ],
+  "83533": [
+   "family",
+   "survival",
+   "war"
+  ],
+  "755898": [
+   "power and corruption",
+   "justice",
+   "fear"
+  ],
+  "1022789": [
+   "self-discovery",
+   "fear",
+   "journey"
+  ],
+  "299534": [
+   "sacrifice",
+   "justice",
+   "friendship"
+  ],
+  "1375646": [
+   "survival",
+   "fear",
+   "sacrifice"
+  ],
+  "414906": [
+   "power and corruption",
+   "justice",
+   "family"
+  ],
+  "122917": [
+   "war",
+   "power and corruption",
+   "friendship"
+  ],
+  "1315772": [
+   "friendship",
+   "journey",
+   "sacrifice"
+  ],
+  "671": [
+   "self-discovery",
+   "family",
+   "justice"
+  ],
+  "1184918": [
+   "survival",
+   "friendship",
+   "family"
+  ],
+  "687163": [
+   "survival",
+   "journey",
+   "self-discovery"
+  ],
+  "1273221": [
+   "survival",
+   "fear",
+   "friendship"
+  ],
+  "3933": [
+   "love",
+   "journey"
+  ],
+  "980431": [
+   "friendship",
+   "journey",
+   "sacrifice"
+  ],
+  "157336": [
+   "journey",
+   "survival"
+  ],
+  "1228710": [
+   "family",
+   "journey"
+  ],
+  "354912": [
+   "family",
+   "journey",
+   "self-discovery"
+  ],
+  "150540": [
+   "family",
+   "friendship",
+   "journey"
+  ],
+  "634649": [
+   "self-discovery"
+  ],
+  "911430": [
+   "journey"
+  ],
+  "1083381": [],
+  "122": [
+   "friendship",
+   "war",
+   "journey"
+  ],
+  "14836": [
+   "sacrifice"
+  ],
+  "866398": [
+   "revenge"
+  ],
+  "502356": [
+   "family",
+   "journey"
+  ],
+  "693134": [
+   "journey",
+   "revenge",
+   "family"
+  ],
+  "872585": [
+   "war"
+  ],
+  "361743": [],
+  "335984": [
+   "journey"
+  ],
+  "1081003": [
+   "journey",
+   "revenge",
+   "justice"
+  ],
+  "129": [
+   "family",
+   "self-discovery"
+  ],
+  "933260": [],
+  "549509": [],
+  "533535": [
+   "survival"
+  ],
+  "27205": [],
+  "24428": [
+   "survival"
+  ],
+  "967941": [
+   "friendship"
+  ],
+  "1010581": [
+   "family"
+  ],
+  "99861": [
+   "survival",
+   "journey"
+  ],
+  "205596": [
+   "war"
+  ],
+  "131631": [
+   "war",
+   "survival",
+   "love"
+  ],
+  "698687": [
+   "friendship"
+  ],
+  "76341": [
+   "survival"
+  ],
+  "155": [
+   "justice",
+   "fear"
+  ],
+  "1301421": [],
+  "447365": [
+   "friendship"
+  ],
+  "98": [
+   "power and corruption",
+   "survival"
+  ],
+  "1327819": [],
+  "138843": [
+   "fear"
+  ],
+  "438631": [
+   "family",
+   "survival",
+   "fear"
+  ],
+  "20352": [
+   "family",
+   "self-discovery"
+  ],
+  "4935": [
+   "war"
+  ],
+  "76600": [
+   "family",
+   "survival"
+  ],
+  "10138": [],
+  "672": [
+   "friendship"
+  ],
+  "1311031": [
+   "survival",
+   "war"
+  ],
+  "350": [],
+  "10192": [
+   "love"
+  ],
+  "950387": [
+   "journey"
+  ],
+  "1226863": [
+   "family",
+   "journey"
+  ],
+  "19995": [],
+  "454639": [
+   "family",
+   "self-discovery"
+  ],
+  "156022": [
+   "justice",
+   "revenge"
+  ],
+  "985939": [
+   "friendship",
+   "survival",
+   "fear"
+  ],
+  "1234821": [
+   "survival",
+   "family"
+  ],
+  "285": [
+   "journey"
+  ],
+  "674": [
+   "friendship"
+  ],
+  "558449": [
+   "power and corruption"
+  ],
+  "93456": [],
+  "508947": [],
+  "617126": [
+   "family"
+  ],
+  "1419406": [
+   "justice"
+  ],
+  "244786": [
+   "sacrifice"
+  ],
+  "673": [],
+  "803796": [],
+  "57800": [
+   "journey"
+  ],
+  "198663": [
+   "survival",
+   "self-discovery"
+  ],
+  "8355": [],
+  "1233413": [
+   "family"
+  ],
+  "569094": [
+   "love",
+   "journey"
+  ],
+  "1212763": [
+   "family",
+   "fear",
+   "love"
+  ],
+  "798645": [
+   "family",
+   "survival"
+  ],
+  "73723": [
+   "love"
+  ],
+  "204922": [],
+  "1368166": [
+   "power and corruption"
+  ],
+  "936075": [
+   "journey"
+  ],
+  "1265609": [
+   "survival"
+  ],
+  "453395": [
+   "journey"
+  ],
+  "436969": [],
+  "1242898": [
+   "journey"
+  ],
+  "12445": [
+   "journey"
+  ],
+  "1495": [
+   "war"
+  ],
+  "1168190": [
+   "family"
+  ],
+  "810": [
+   "journey"
+  ],
+  "580489": [],
+  "931285": [
+   "survival"
+  ],
+  "284054": [
+   "war",
+   "power and corruption"
+  ],
+  "557": [],
+  "7518": [
+   "family"
+  ],
+  "1061474": [
+   "journey",
+   "self-discovery"
+  ],
+  "269149": [
+   "justice",
+   "self-discovery"
+  ],
+  "82702": [
+   "war",
+   "journey",
+   "friendship"
+  ],
+  "1314481": [],
+  "12153": [
+   "family"
+  ],
+  "68721": [
+   "revenge",
+   "journey"
+  ],
+  "105864": [
+   "journey",
+   "friendship"
+  ],
+  "1007757": [
+   "journey"
+  ],
+  "385687": [
+   "family",
+   "revenge",
+   "love"
+  ],
+  "177572": [
+   "friendship"
+  ],
+  "58": [
+   "survival",
+   "journey"
+  ],
+  "318846": [],
+  "16869": [
+   "war",
+   "fear"
+  ],
+  "585": [
+   "friendship"
+  ],
+  "381284": [],
+  "912649": [
+   "survival",
+   "sacrifice"
+  ],
+  "466420": [
+   "justice"
+  ],
+  "76757": [
+   "power and corruption"
+  ],
+  "637649": [
+   "revenge"
+  ],
+  "1241982": [
+   "journey"
+  ],
+  "566525": [
+   "self-discovery"
+  ],
+  "786892": [
+   "survival",
+   "war",
+   "journey"
+  ],
+  "324552": [
+   "power and corruption"
+  ],
+  "11770": [
+   "family",
+   "friendship"
+  ],
+  "713704": [
+   "family",
+   "survival",
+   "fear"
+  ],
+  "120": [
+   "journey",
+   "friendship"
+  ],
+  "1290821": [
+   "survival"
+  ],
+  "324786": [
+   "war"
+  ],
+  "1726": [
+   "justice"
+  ],
+  "1100988": [
+   "survival"
+  ],
+  "939243": [
+   "friendship"
+  ],
+  "1317288": [
+   "self-discovery"
+  ],
+  "552524": [
+   "family",
+   "friendship"
+  ],
+  "541671": [],
+  "2034": [
+   "power and corruption"
+  ],
+  "417384": [
+   "fear"
+  ],
+  "11324": [],
+  "411": [
+   "journey"
+  ],
+  "529203": [
+   "family",
+   "survival",
+   "journey"
+  ],
+  "41630": [
+   "love",
+   "friendship"
+  ],
+  "1124620": [
+   "family"
+  ],
+  "315635": [
+   "justice"
+  ]
+ },
+ "done": [
+  "1084242",
+  "1084244",
+  "1101383",
+  "1275779",
+  "1339713",
+  "1368337",
+  "299536",
+  "460458",
+  "83533",
+  "969681",
+  "1022789",
+  "1184918",
+  "122917",
+  "1315772",
+  "1375646",
+  "299534",
+  "414906",
+  "671",
+  "687163",
+  "755898",
+  "1083381",
+  "1228710",
+  "1273221",
+  "150540",
+  "157336",
+  "354912",
+  "3933",
+  "634649",
+  "911430",
+  "980431",
+  "1081003",
+  "122",
+  "129",
+  "14836",
+  "335984",
+  "361743",
+  "502356",
+  "693134",
+  "866398",
+  "872585",
+  "1010581",
+  "131631",
+  "205596",
+  "24428",
+  "27205",
+  "533535",
+  "549509",
+  "933260",
+  "967941",
+  "99861",
+  "1301421",
+  "1327819",
+  "138843",
+  "155",
+  "20352",
+  "438631",
+  "447365",
+  "698687",
+  "76341",
+  "98",
+  "10138",
+  "10192",
+  "1226863",
+  "1311031",
+  "19995",
+  "350",
+  "4935",
+  "672",
+  "76600",
+  "950387",
+  "1234821",
+  "156022",
+  "285",
+  "454639",
+  "508947",
+  "558449",
+  "617126",
+  "674",
+  "93456",
+  "985939",
+  "1212763",
+  "1233413",
+  "1419406",
+  "198663",
+  "244786",
+  "569094",
+  "57800",
+  "673",
+  "803796",
+  "8355",
+  "1242898",
+  "12445",
+  "1265609",
+  "1368166",
+  "204922",
+  "436969",
+  "453395",
+  "73723",
+  "798645",
+  "936075",
+  "1061474",
+  "1168190",
+  "1495",
+  "269149",
+  "284054",
+  "557",
+  "580489",
+  "7518",
+  "810",
+  "931285",
+  "1007757",
+  "105864",
+  "12153",
+  "1314481",
+  "177572",
+  "318846",
+  "385687",
+  "58",
+  "68721",
+  "82702",
+  "1241982",
+  "16869",
+  "381284",
+  "466420",
+  "566525",
+  "585",
+  "637649",
+  "76757",
+  "786892",
+  "912649",
+  "1100988",
+  "11770",
+  "120",
+  "1290821",
+  "1317288",
+  "1726",
+  "324552",
+  "324786",
+  "713704",
+  "939243",
+  "1124620",
+  "11324",
+  "2034",
+  "315635",
+  "411",
+  "41630",
+  "417384",
+  "529203",
+  "541671",
+  "552524"
+ ],
+ "calls": [
+  {
+   "movies": 10,
+   "seconds": 26.5,
+   "prompt": 919,
+   "answer": 296
+  },
+  {
+   "movies": 10,
+   "seconds": 18.4,
+   "prompt": 897,
+   "answer": 304
+  },
+  {
+   "movies": 10,
+   "seconds": 33.0,
+   "prompt": 735,
+   "answer": 259
+  },
+  {
+   "movies": 10,
+   "seconds": 16.1,
+   "prompt": 795,
+   "answer": 394
+  },
+  {
+   "movies": 10,
+   "seconds": 12.0,
+   "prompt": 852,
+   "answer": 160
+  },
+  {
+   "movies": 10,
+   "seconds": 27.0,
+   "prompt": 843,
+   "answer": 370
+  },
+  {
+   "movies": 10,
+   "seconds": 12.2,
+   "prompt": 838,
+   "answer": 344
+  },
+  {
+   "movies": 10,
+   "seconds": 12.4,
+   "prompt": 993,
+   "answer": 314
+  },
+  {
+   "movies": 10,
+   "seconds": 9.8,
+   "prompt": 684,
+   "answer": 161
+  },
+  {
+   "movies": 10,
+   "seconds": 13.2,
+   "prompt": 775,
+   "answer": 354
+  },
+  {
+   "movies": 10,
+   "seconds": 11.9,
+   "prompt": 736,
+   "answer": 157
+  },
+  {
+   "movies": 10,
+   "seconds": 36.2,
+   "prompt": 819,
+   "answer": 381
+  },
+  {
+   "movies": 10,
+   "seconds": 14.0,
+   "prompt": 803,
+   "answer": 376
+  },
+  {
+   "movies": 10,
+   "seconds": 10.6,
+   "prompt": 700,
+   "answer": 166
+  },
+  {
+   "movies": 10,
+   "seconds": 14.3,
+   "prompt": 708,
+   "answer": 364
+  }
+ ],
+ "missing": 0
+}

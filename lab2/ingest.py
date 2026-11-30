@@ -36,26 +36,38 @@ def main() -> None:
     step = args.chunk_size - args.overlap
     
     for index, row in df.iterrows():
-        text = clean_text(row.get('text_content', ''))
-        if not text:
+        synopsis = clean_text(row.get('text_content', ''))
+        if not synopsis:
             continue
 
-        pieces = chunk_text(text, chunk_size=args.chunk_size, overlap=args.overlap)
         title = str(row.get('title', 'Unknown'))
+        genres = str(row.get('genres', ''))
+        release_date = str(row.get('release_date', ''))
+        rating = float(row.get('rating', 0.0))
+
+      
+        pieces = chunk_text(synopsis, chunk_size=args.chunk_size, overlap=args.overlap)
         
+       
+        meta_prefix = f"Movie: {title} ({release_date}), Genres: {genres}, Rating: {rating}. Synopsis: "
+
         for j, piece in enumerate(pieces):
-            chunks.append(piece)
+     
+            enriched_piece = meta_prefix + piece
+            chunks.append(enriched_piece)
+         
             metadatas.append({
                 "source": title, 
-                "genres": str(row.get('genres', '')),
-                "release_date": str(row.get('release_date', '')),
-                "rating": float(row.get('rating', 0.0)),
+                "genres": genres,
+                "release_date": release_date,
+                "rating": rating,
                 "chunk_index": j,
                 "n_chunks": len(pieces),
                 "start_word": j * step,
             })
             
-        print(f"  {title[:38]:<40} {len(text.split()):>6} words -> {len(pieces):>4} chunks")
+        print(f"  {title[:38]:<40} {len(synopsis.split()):>6} words -> {len(pieces):>4} chunks")
+            
 
     if not chunks:
         raise SystemExit("Corpus produced no chunks -- is it empty?")

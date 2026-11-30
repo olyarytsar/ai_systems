@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {"id": "Q1", "kind": "lab1", "question": "What happens to Mei in Turning Red when she gets too excited?", "expected": "She transforms into a giant red panda"},
+    {"id": "Q2", "kind": "lab1", "question": "Who is the top scare team at Monsters, Inc., and what is the name of the little girl who wanders into their world?", "expected": "Sulley and Mike Wazowski; the girl is Boo"},
+    {"id": "Q3", "kind": "lab1", "question": "Who does Moana travel with in Moana 2?", "expected": "Maui and a new crew"},
+    {"id": "Q4", "kind": "lab1", "question": "Which characters appear in both Pirates of the Caribbean movies in the database?", "expected": "Captain Jack Sparrow, Will Turner, Elizabeth Swann and Davy Jones (Barbossa and Lord Cutler Beckett appear only in At World's End)"},
+    {"id": "Q5", "kind": "lab1", "question": "In which movies in the database does Tony Stark appear?", "expected": "Iron Man; Iron Man 2; Iron Man 3; Avengers: Age of Ultron; Spider-Man: Homecoming"},
+    {"id": "Q6", "kind": "lab1", "question": "How many Harry Potter movies are in the database?", "expected": "Five: Philosopher's Stone, Chamber of Secrets, Goblet of Fire, Prisoner of Azkaban, Deathly Hallows: Part 2"},
+    {"id": "Q7", "kind": "lab1", "question": "Which Harry Potter movie in the database has the highest rating?", "expected": "Harry Potter and the Deathly Hallows: Part 2 (8.081)"},
+    {"id": "Q8", "kind": "lab1", "question": "Which Spider-Man movie in the database was released most recently?", "expected": "Spider-Man: Brand New Day (2026-07-29)"},
+    {"id": "Q9", "kind": "lab1", "question": "Which actor plays Captain Jack Sparrow in Pirates of the Caribbean?", "expected": "not stated (the summaries name no actors)"},
+    {"id": "Q10", "kind": "lab1", "question": "How does Harry defeat Voldemort in Harry Potter and the Deathly Hallows: Part 2?", "expected": "not stated (the summary only says Harry discovers three magical objects that give him powers to rival Voldemort)"},
+    {"id": "R1", "kind": "relationship", "question": "Who are Woody's allies in Toy Story 5?", "expected": "Buzz and Jessie, and the rest of the gang (Toy Story 5)"},
+    {"id": "R2", "kind": "relationship", "question": "Which characters are enemies of Harry Potter?", "expected": "Voldemort (Philosopher's Stone: 'the villain'; Goblet of Fire; Deathly Hallows: Part 2). Prisoner of Azkaban says only that dangerous wizard Sirius Black is heading to Hogwarts"},
+    {"id": "R3", "kind": "relationship", "question": "In which movies does the character Peter Parker appear?", "expected": "Spider-Man; Spider-Man: Homecoming; Spider-Man: No Way Home; Spider-Man: Brand New Day"},
+    {"id": "R4", "kind": "relationship", "question": "Which animation movies in the database have a character who is a member of a team or group?", "expected": "At least: Toy Story 5 (the gang), Inside Out (the Emotions team), Spider-Man: Across the Spider-Verse (Spider Society), Big Hero 6 (Hiro's team of friends), Monsters, Inc. (scare team); Moana 2 mentions a crew"},
+    {"id": "R5", "kind": "relationship", "question": "Which movies in the database are about friendship?", "expected": "Movies whose summary names friends or friendship, e.g.: Spider-Man: Brand New Day, Avatar Aang: The Last Airbender, The Lord of the Rings: The Return of the King, Transformers One, Harry Potter and the Goblet of Fire, Spider-Man: Across the Spider-Verse, Ice Age: Dawn of the Dinosaurs, Big Hero 6, How to Train Your Dragon 2, The Good Dinosaur (14 summaries contain 'friend'; a shorter correct list is 'partly')"},
+    {"id": "R6", "kind": "relationship", "question": "Which other movies in the database belong to the same franchise as Harry Potter and the Chamber of Secrets?", "expected": "Harry Potter and the Philosopher's Stone; Harry Potter and the Goblet of Fire; Harry Potter and the Prisoner of Azkaban; Harry Potter and the Deathly Hallows: Part 2"}
+  ]
+}

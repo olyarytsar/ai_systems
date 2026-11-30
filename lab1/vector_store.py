@@ -3,7 +3,7 @@ from typing import Optional
 
 import chromadb
 
-from embedding_client import EmbeddingClient
+from lab2.results.embedding_client import EmbeddingClient
 
 
 class VectorStore:

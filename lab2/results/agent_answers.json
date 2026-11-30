@@ -1,0 +1,260 @@
+[
+ {
+  "run": 1,
+  "id": "A1",
+  "turns": [
+   "How many movies in the database belong to the genre Animation?"
+  ],
+  "answers": [
+   "There are **36 movies** in the database that belong to the genre Animation. [list_movies]"
+  ],
+  "answer": "There are **36 movies** in the database that belong to the genre Animation. [list_movies]",
+  "tool_calls": [
+   {
+    "tool": "list_movies",
+    "args": {
+     "genre": "Animation"
+    }
+   }
+  ],
+  "model_calls": 2,
+  "seconds": 4.8
+ },
+ {
+  "run": 1,
+  "id": "A2",
+  "turns": [
+   "Who is Peter Parker's mentor in Spider-Man: Homecoming?"
+  ],
+  "answers": [
+   "Tony Stark is Peter Parker's mentor in *Spider-Man: Homecoming* [315635#0]."
+  ],
+  "answer": "Tony Stark is Peter Parker's mentor in *Spider-Man: Homecoming* [315635#0].",
+  "tool_calls": [
+   {
+    "tool": "character_facts",
+    "args": {
+     "name": "Peter Parker"
+    }
+   }
+  ],
+  "model_calls": 2,
+  "seconds": 4.6
+ },
+ {
+  "run": 1,
+  "id": "A3",
+  "turns": [
+   "Which Harry Potter movie has the highest rating, and what is it about?"
+  ],
+  "answers": [
+   "The highest‑rated Harry Potter movie is **Harry Potter and the Deathly Hallows: Part 2** (rating 8.081) [movie 12445]. It follows Harry, Ron and Hermione as they continue their quest to defeat Voldemort, and Harry discovers three magical objects that give him the power to rival the Dark Lord [chunk 12445#0]."
+  ],
+  "answer": "The highest‑rated Harry Potter movie is **Harry Potter and the Deathly Hallows: Part 2** (rating 8.081) [movie 12445]. It follows Harry, Ron and Hermione as they continue their quest to defeat Voldemort, and Harry discovers three magical objects that give him the power to rival the Dark Lord [chunk 12445#0].",
+  "tool_calls": [
+   {
+    "tool": "list_movies",
+    "args": {
+     "franchise": "Harry Potter",
+     "sort_by": "rating"
+    }
+   },
+   {
+    "tool": "search_movies",
+    "args": {
+     "query": "Harry Potter and the Deathly Hallows: Part 2"
+    }
+   }
+  ],
+  "model_calls": 3,
+  "seconds": 16.7
+ },
+ {
+  "run": 1,
+  "id": "A4",
+  "turns": [
+   "Which animation movie in the database has the highest rating?",
+   "And when was it released?"
+  ],
+  "answers": [
+   "The highest‑rated animation movie in the database is **Avatar Aang: The Last Airbender** (released 2026‑07‑24, rating 9.062) — [movie 980431].",
+   "The release date for **Avatar Aang: The Last Airbender** is **24 July 2026** — [movie 980431]."
+  ],
+  "answer": "The release date for **Avatar Aang: The Last Airbender** is **24 July 2026** — [movie 980431].",
+  "tool_calls": [
+   {
+    "tool": "list_movies",
+    "args": {
+     "genre": "Animation",
+     "sort_by": "rating",
+     "descending": true
+    }
+   }
+  ],
+  "model_calls": 3,
+  "seconds": 3.6
+ },
+ {
+  "run": 1,
+  "id": "A5",
+  "turns": [
+   "What was the box office of Iron Man 3?"
+  ],
+  "answers": [
+   "The database does not contain box office information for Iron Man 3."
+  ],
+  "answer": "The database does not contain box office information for Iron Man 3.",
+  "tool_calls": [
+   {
+    "tool": "search_movies",
+    "args": {
+     "query": "Iron Man 3"
+    }
+   },
+   {
+    "tool": "list_movies",
+    "args": {
+     "title_contains": "Iron Man 3"
+    }
+   }
+  ],
+  "model_calls": 3,
+  "seconds": 11.8
+ },
+ {
+  "run": 1,
+  "id": "A6",
+  "turns": [
+   "How many movies of my favourite genre are in the database?"
+  ],
+  "answers": [
+   "There are **36** movies of the Animation genre in the database. [list_movies]"
+  ],
+  "answer": "There are **36** movies of the Animation genre in the database. [list_movies]",
+  "tool_calls": [
+   {
+    "tool": "list_movies",
+    "args": {
+     "genre": "Animation"
+    }
+   }
+  ],
+  "model_calls": 2,
+  "seconds": 8.8
+ },
+ {
+  "run": 1,
+  "id": "Q6",
+  "turns": [
+   "How many Harry Potter movies are in the database?"
+  ],
+  "answers": [
+   "The database contains **5 Harry Potter movies**, as returned by the `list_movies` tool when filtering by the “Harry Potter” franchise. [1]"
+  ],
+  "answer": "The database contains **5 Harry Potter movies**, as returned by the `list_movies` tool when filtering by the “Harry Potter” franchise. [1]",
+  "tool_calls": [
+   {
+    "tool": "list_movies",
+    "args": {
+     "franchise": "Harry Potter"
+    }
+   }
+  ],
+  "model_calls": 2,
+  "seconds": 4.2
+ },
+ {
+  "run": 1,
+  "id": "Q7",
+  "turns": [
+   "Which Harry Potter movie in the database has the highest rating?"
+  ],
+  "answers": [
+   "The highest‑rated Harry Potter movie in the database is **Harry Potter and the Deathly Hallows: Part 2** with a rating of 8.081 [movie 12445]."
+  ],
+  "answer": "The highest‑rated Harry Potter movie in the database is **Harry Potter and the Deathly Hallows: Part 2** with a rating of 8.081 [movie 12445].",
+  "tool_calls": [
+   {
+    "tool": "list_movies",
+    "args": {
+     "franchise": "Harry Potter",
+     "sort_by": "rating",
+     "descending": true
+    }
+   }
+  ],
+  "model_calls": 2,
+  "seconds": 5.5
+ },
+ {
+  "run": 1,
+  "id": "Q8",
+  "turns": [
+   "Which Spider-Man movie in the database was released most recently?"
+  ],
+  "answers": [
+   "The most recent Spider-Man movie in the database is **Spider-Man: Brand New Day**, released on July 29, 2026 [movie 969681]."
+  ],
+  "answer": "The most recent Spider-Man movie in the database is **Spider-Man: Brand New Day**, released on July 29, 2026 [movie 969681].",
+  "tool_calls": [
+   {
+    "tool": "list_movies",
+    "args": {
+     "franchise": "Spider-Man",
+     "sort_by": "date",
+     "descending": true
+    }
+   }
+  ],
+  "model_calls": 2,
+  "seconds": 6.3
+ },
+ {
+  "run": 1,
+  "id": "R1",
+  "turns": [
+   "Who are Woody's allies in Toy Story 5?"
+  ],
+  "answers": [
+   "In Toy Story 5, Woody is a member of \"the gang\" alongside Buzz and Jessie [1084244#0]. The synopsis describes Buzz, Woody, Jessie and the rest of the gang working together against a new threat to playtime [1084244#0]. The database doesn't list specific named allies for Woody beyond this general group membership."
+  ],
+  "answer": "In Toy Story 5, Woody is a member of \"the gang\" alongside Buzz and Jessie [1084244#0]. The synopsis describes Buzz, Woody, Jessie and the rest of the gang working together against a new threat to playtime [1084244#0]. The database doesn't list specific named allies for Woody beyond this general group membership.",
+  "tool_calls": [
+   {
+    "tool": "search_movies",
+    "args": {
+     "query": "Toy Story 5 Woody allies"
+    }
+   },
+   {
+    "tool": "character_facts",
+    "args": {
+     "name": "Woody"
+    }
+   }
+  ],
+  "model_calls": 3,
+  "seconds": 14.4
+ },
+ {
+  "run": 1,
+  "id": "R2",
+  "turns": [
+   "Which characters are enemies of Harry Potter?"
+  ],
+  "answers": [
+   "Based on the database, Harry Potter's enemies are:\n\n1. **Voldemort** - shown as Harry Potter's enemy in the graph [12445#0, 12445#1]\n2. **Sirius Black** - shown as an enemy of Harry Potter [673#0]"
+  ],
+  "answer": "Based on the database, Harry Potter's enemies are:\n\n1. **Voldemort** - shown as Harry Potter's enemy in the graph [12445#0, 12445#1]\n2. **Sirius Black** - shown as an enemy of Harry Potter [673#0]",
+  "tool_calls": [
+   {
+    "tool": "character_facts",
+    "args": {
+     "name": "Harry Potter"
+    }
+   }
+  ],
+  "model_calls": 2,
+  "seconds": 5.6
+ }
+]
